@@ -1,10 +1,10 @@
 # DVLD Learning Lab
 
-> An engineering laboratory for exploring software architecture, system analysis, and software design using the DVLD project as a case study.
+> An engineering laboratory for exploring software architecture, system analysis, and software design using the DVLD Windows Forms project as a case study.
 
 ## What is DVLD?
 
-**DVLD** stands for **Driving & Vehicle License Department**.
+**DVLD** stands for **Driving & Vehicle License Department**. 
 
 ## Why This Repository Exists
 
