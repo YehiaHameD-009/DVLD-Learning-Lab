@@ -80,7 +80,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="DVLD Business Tier\DVLD_Business_Tier.csproj">
+    <ProjectReference Include="..\DVLD Business Tier\DVLD_Business_Tier.csproj">
       <Project>{04e67d15-e108-4590-a469-505569f9175f}</Project>
       <Name>DVLD_Business_Tier</Name>
     </ProjectReference>
