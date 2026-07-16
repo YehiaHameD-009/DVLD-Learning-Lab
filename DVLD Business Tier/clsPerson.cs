@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Data;
+using DVLD_Business_Tier;
 using DVLD_DataAccess_Tier;
 
 namespace DVLD.Business
@@ -9,16 +10,11 @@ namespace DVLD.Business
         public enum EnMode { AddNew = 0, Update = 1 };
         public EnMode Mode = EnMode.AddNew;
         public int PersonID { get; set; }
-
         public string NationalNo{ get; set; }
-
         public string FirstName { get; set; }
-
         public string SecondName { get; set; }
-
         public string ThirdName { get; set; }
-
-        public string LastName { get; set; }
+        public string LastName { get; set; }       
 
         // to Get FullName without data redundancy ITs a derived Composite Attribute 
         public string FullName =>
@@ -34,16 +30,14 @@ namespace DVLD.Business
         // }
 
         public DateTime DateOfBirth { get; set; }
-
         public short Gendor { get; set; }
-
         public int NationalityCountryID { get; set; }
-
         public string Address { get; set; }
-
         public string Email { get; set; }
-
         public string Phone { get; set; }
+
+        // For Composition Case
+        public clsCountry CountryInfo;
 
         private string _ImagePath;
         public string ImagePath
@@ -88,6 +82,7 @@ namespace DVLD.Business
             this.Address = Address;
             this.Email = Email;
             this.Phone = Phone;
+            this.CountryInfo = clsCountry.Find(NationalityCountryID);
             this.ImagePath = ImagePath;
 
             Mode = EnMode.Update;
