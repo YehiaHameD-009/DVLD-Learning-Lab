@@ -19,7 +19,7 @@ namespace DVLD_DataAccess_Tier
                                                  DateOfBirth, Gendor, NationalityCountryID, Address,  
                                                  Email, Phone,  ImagePath)
                              VALUES (@NationalNo, @FirstName, @SecondName, @ThirdName, @LastName, 
-                                     @DateOfBirth, @Gendor, @Address, @Phone, @Email, @NationalityCountryID, @ImagePath);
+                                     @DateOfBirth, @Gendor, @NationalityCountryID,@Address, @Email, @Phone,  @ImagePath);
                              SELECT SCOPE_IDENTITY();";
             SqlCommand command = new SqlCommand(query, connection);
 
@@ -97,7 +97,7 @@ namespace DVLD_DataAccess_Tier
             bool isFound = false;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
 
-            string query = "SELECT * FROM People WHERE PersinID = @PersonID";
+            string query = "SELECT * FROM People WHERE PersonID = @PersonID";
             SqlCommand command = new SqlCommand(query, connection);
 
             command.Parameters.AddWithValue("@PersonID", PersonID);

@@ -51,7 +51,7 @@ namespace DVLD.Business
         {
             this.PersonID = -1;
             this.FirstName = "";
-            this.LastName = "";
+            this.SecondName = "";
             this.ThirdName = "";
             this.LastName = "";
             this.DateOfBirth = DateTime.Now;
