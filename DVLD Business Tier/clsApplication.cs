@@ -16,8 +16,9 @@ namespace DVLD_Business_Tier
                                        NewInternationalLicense = 6, RetakeTest = 7};
         public enum EnApplicationStatus { New = 1, Cancelled = 2, Completed = 3};
         public int ApplicationID { get; set; }
-
+        // compostion         
         public int ApplicantPersonID { get; set; }
+        public clsPerson PersonInfo { get; set; }
         public string ApplicationFullName
         {
             get
@@ -27,7 +28,7 @@ namespace DVLD_Business_Tier
         }
 
         public DateTime ApplicationDate { get; set; }
-
+        //compostion
         public int ApplicationTypeID { get; set; }
         public clsApplicationType ApplicationTypeInfo;
 
@@ -60,7 +61,7 @@ namespace DVLD_Business_Tier
         public DateTime LastStatusDate { get; set; }
 
         public float PaidFees { get; set; }
-
+        //compostion
         public int CreatedByUserID { get; set; }
         public clsUser CreatedByUserInfo;
 
@@ -84,6 +85,7 @@ namespace DVLD_Business_Tier
         {
             this.ApplicationID = ApplicationID;
             this.ApplicantPersonID = ApplicantPersonID;
+            this.PersonInfo = clsPerson.Find(ApplicantPersonID);
             this.ApplicationDate = ApplicationDate;
             this.ApplicationTypeID = ApplicationTypeID;
             this.ApplicationTypeInfo = clsApplicationType.FindApplicationTypeByID(ApplicationTypeID);
