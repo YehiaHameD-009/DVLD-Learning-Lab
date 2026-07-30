@@ -138,5 +138,19 @@ namespace DVLD_Business_Tier
             return clsLocalDrivingLicenseApplicationData.GetAllLocalDrivingLicenseApplications();
         }
 
+        public bool Delete()
+        {
+            bool IsLocalDrivingLicenseApplicationDeleted = false;
+            bool IsBaseApplicationDeleted = false;
+
+            IsLocalDrivingLicenseApplicationDeleted = clsLocalDrivingLicenseApplicationData.DeleteLocalDrivingLicenseApplication
+                                                                             (this.LocalDrivingLicenseApplicationID);
+            if(!IsLocalDrivingLicenseApplicationDeleted)
+                return false;
+            IsBaseApplicationDeleted = base.DeleteApplication();
+
+            return IsBaseApplicationDeleted;
+        }
+
     }
 }
