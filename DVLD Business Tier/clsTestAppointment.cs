@@ -182,5 +182,10 @@ namespace DVLD_Business_Tier
                                                                                     this.LocalDrivingLicenseApplicationID);
         }
 
+        private int _GetTestID()
+        {
+            return clsTestAppointmentData.GetTestID(TestAppointmentID);
+        }
+
     }
 }
