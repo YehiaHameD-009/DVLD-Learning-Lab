@@ -12,8 +12,6 @@ namespace DVLD_Business_Tier
     {
         public enum enMode { AddNew = 0, Update = 1 };
         public enMode Mode = enMode.AddNew;
-
-
         public int DetainID { set; get; }
         public int LicenseID { set; get; }
         public DateTime DetainDate { set; get; }
@@ -55,7 +53,7 @@ namespace DVLD_Business_Tier
             this.ReleaseDate = ReleaseDate;
             this.ReleasedByUserID = ReleasedByUserID;
             this.ReleaseApplicationID = ReleaseApplicationID;
-            this.ReleasedByUserInfo = clsUser.FindByPersonID(this.ReleasedByUserID);
+            this.ReleasedByUserInfo = clsUser.FindByUserID(this.ReleasedByUserID);
 
             Mode = enMode.Update;
         }
@@ -100,6 +98,56 @@ namespace DVLD_Business_Tier
             }
                
 
+        }
+
+        public static DataTable GetAllDetainedLicenses()
+        {
+            return clsDetainedLicenseData.GetAllDetainedLicenses();
+
+        }
+
+        private bool _AddNewDetainedLicense()
+        {           
+            this.DetainID = clsDetainedLicenseData.AddNewDetainedLicense(this.LicenseID, this.DetainDate, 
+                                                                         this.FineFees, this.CreatedByUserID);
+            return (this.DetainID != -1);
+        }
+
+        private bool _UpdateDetainedLicense()
+        {            
+            return clsDetainedLicenseData.UpdateDetainedLicense(this.DetainID, this.LicenseID, this.DetainDate, 
+                                                                this.FineFees, this.CreatedByUserID);
+        }
+
+        public bool Save()
+        {
+            switch (Mode)
+            {
+                case enMode.AddNew:
+                    if (_AddNewDetainedLicense())
+                    {
+                        Mode = enMode.Update;
+                        return true;
+                    }
+                    else
+                    {
+                        return false;
+                    }
+                case enMode.Update:
+                    return _UpdateDetainedLicense();
+            }
+
+            return false;
+        }
+
+        public bool ReleaseDetainedLicense(int ReleasedByUserID, int ReleaseApplicationID)
+        {
+            return clsDetainedLicenseData.ReleaseDetainedLicense(this.DetainID, ReleasedByUserID, ReleaseApplicationID);
+        }
+
+        public static bool IsLicenseDetained(int LicenseID)
+        {
+            return clsDetainedLicenseData.IsLicenseDetained(LicenseID);
         }
     }
 }

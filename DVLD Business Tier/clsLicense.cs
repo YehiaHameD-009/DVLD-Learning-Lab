@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
+using System.Runtime.CompilerServices;
 using System.Text;
 using System.Threading.Tasks;
 using static DVLD_Business_Tier.clsLicense;
@@ -25,8 +26,13 @@ namespace DVLD_Business_Tier
         public string Notes { get; set; }
         public float PaidFees { get; set; }
         public bool IsActive { get; set; }
+        public clsDetainedLicense DetainedLicenseInfo { get; set; }
         public EnIssueReason IssueReason { get; set; }
         public int CreatedByUserID { get; set; }
+        public bool IsDetained
+        {
+            get {return clsDetainedLicense.IsLicenseDetained(this.LicenseID); }
+        }
 
         public clsLicense()
         {
@@ -262,6 +268,44 @@ namespace DVLD_Business_Tier
             return NewLicense;
         }
 
+        public int Detain(float FineFees , int CreatedByUserID)
+        {
+            clsDetainedLicense DetainedLicense = new clsDetainedLicense();
 
+            DetainedLicense.LicenseID = this.LicenseID;
+            DetainedLicense.DetainDate = DateTime.Now;
+            DetainedLicense.FineFees = FineFees;
+            DetainedLicense.CreatedByUserID = CreatedByUserID;
+
+            if (!DetainedLicense.Save())
+            {
+                return -1;
+            }
+
+            return DetainedLicense.DetainID;
+        }
+
+        public bool ReleaseDetainedLicense(int ReleaseByUserID, ref int ApplicationID)
+        {
+            clsApplication Application = new clsApplication();
+
+            Application.ApplicantPersonID = this.DriverInfo.PersonID;
+            Application.ApplicationTypeID = (int)clsApplication.EnApplicationType.ReleaseDetainedDrivingLicsense;
+            Application.ApplicationStatus = clsApplication.EnApplicationStatus.Completed;
+            Application.LastStatusDate = DateTime.Now;
+            Application.PaidFees = clsApplicationType.
+            FindApplicationTypeByID((int)clsApplication.EnApplicationType.ReleaseDetainedDrivingLicsense).ApplicationTypeFees;
+            Application.CreatedByUserID = ReleaseByUserID;
+
+            if (!Application.Save())
+            {
+                ApplicationID = -1;
+                return false;
+            }
+
+            ApplicationID = Application.ApplicationID;
+
+            return this.DetainedLicenseInfo.ReleaseDetainedLicense(ReleaseByUserID,ApplicationID);
+        }
     }
 }
