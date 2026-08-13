@@ -188,7 +188,7 @@ namespace DVLD_DataAccess_Tier
         {
             int rowsAffected = 0;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
-            string query = @"DELETE LocalDrivingLicenseApplication
+            string query = @"DELETE LocalDrivingLicenseApplications
                              WHERE LocalDrivingLicenseApplicationID = @LocalDrivingLicenseApplicationID";
 
             SqlCommand command = new SqlCommand (query, connection);
