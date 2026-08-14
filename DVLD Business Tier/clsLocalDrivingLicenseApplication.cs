@@ -14,6 +14,7 @@ namespace DVLD_Business_Tier
         public int LocalDrivingLicenseApplicationID { get; set; }
 
         public int LicenseClassID { get; set; }
+        public clsLicenseClass LicenseClassInfo;
 
         public string PersonFullName
         {
@@ -150,6 +151,137 @@ namespace DVLD_Business_Tier
             IsBaseApplicationDeleted = base.DeleteApplication();
 
             return IsBaseApplicationDeleted;
+        }
+
+        public bool DoesPassTestType(clsTestTypes.enTestType TestTypeID)
+        {
+            return clsLocalDrivingLicenseApplicationData.DoesPassTestType(this.LocalDrivingLicenseApplicationID, (int)TestTypeID);
+        }
+
+        public bool DoesAttendTestType(clsTestTypes.enTestType TestTypeID)
+        {
+            return clsLocalDrivingLicenseApplicationData.DoesAttendTestType(this.LocalDrivingLicenseApplicationID, (int)TestTypeID);
+        }
+
+        public byte TotalTrialsPerTest(clsTestTypes.enTestType TestTypeID)
+        {
+            return clsLocalDrivingLicenseApplicationData.TotalTrialsPerTest(this.LocalDrivingLicenseApplicationID, (int)TestTypeID);
+        }
+
+        public static byte TotalTrialsPerTest(int LocalDrivingLicenseApplicationID, clsTestTypes.enTestType TestTypeID)
+
+        {
+            return clsLocalDrivingLicenseApplicationData.TotalTrialsPerTest(LocalDrivingLicenseApplicationID, (int)TestTypeID);
+        }
+
+        public bool AttendedTest(clsTestTypes.enTestType TestTypeID)
+
+        {
+            return clsLocalDrivingLicenseApplicationData.TotalTrialsPerTest(this.LocalDrivingLicenseApplicationID, (int)TestTypeID) > 0;
+        }
+
+        public static bool AttendedTest(int LocalDrivingLicenseApplicationID, clsTestTypes.enTestType TestTypeID)
+
+        {
+            return clsLocalDrivingLicenseApplicationData.TotalTrialsPerTest(LocalDrivingLicenseApplicationID, (int)TestTypeID) > 0;
+        }
+
+        public bool IsThereAnActiveScheduledTest(clsTestTypes.enTestType TestTypeID)
+
+        {
+
+            return clsLocalDrivingLicenseApplicationData.IsThereAnActiveScheduledTest(this.LocalDrivingLicenseApplicationID, (int)TestTypeID);
+        }
+
+        public static bool IsThereAnActiveScheduledTest(int LocalDrivingLicenseApplicationID, clsTestTypes.enTestType TestTypeID)
+
+        {
+
+            return clsLocalDrivingLicenseApplicationData.IsThereAnActiveScheduledTest(LocalDrivingLicenseApplicationID, (int)TestTypeID);
+        }
+
+        public clsTest GetLastTestPerTestType(clsTestTypes.enTestType TestTypeID)
+        {
+            return clsTest.FindLastTestByPersonIDandLicenseClassID(this.ApplicantPersonID, this.LicenseClassID, (int)TestTypeID);
+        }
+
+        public byte GetPassedTestCount()
+        {
+            return clsTest.GetPassedTestCount(this.LocalDrivingLicenseApplicationID);
+        }
+
+        public static byte GetPassedTestCount(int LocalDrivingLicenseApplicationID)
+        {
+            return clsTest.GetPassedTestCount(LocalDrivingLicenseApplicationID);
+        }
+
+        public bool PassedAllTests()
+        {
+            return clsTest.IsAllTestsPassed(this.LocalDrivingLicenseApplicationID);
+        }
+
+        public static bool PassedAllTests(int LocalDrivingLicenseApplicationID)
+        {            
+            return clsTest.IsAllTestsPassed(LocalDrivingLicenseApplicationID);
+        }
+
+        public int IssueLicenseForTheFirtTime(string Notes, int CreatedByUserID)
+        {
+            if (!PassedAllTests())
+            {
+                return -1;
+            }
+            int driverID = -1;
+            clsDriver driver = clsDriver.FindByPersonID(this.ApplicantPersonID);
+
+            if (driver == null)
+            {
+                driver = new clsDriver();
+                driver.PersonID = this.ApplicantPersonID;
+                driver.CreatedByUserID = CreatedByUserID;
+                if (driver.Save())
+                {
+                    driverID = driver.DriverID;
+                }
+                else
+                {
+                    return -1;
+                }
+            }
+            else
+            {
+                driverID = driver.DriverID;
+            }
+            clsLicense license = new clsLicense();
+            license.ApplicationID = this.ApplicationID;
+            license.DriverID = driverID;
+            license.LicenseClass = this.LicenseClassID;
+            license.IssueDate = DateTime.Now;
+            license.ExpirationDate = DateTime.Now.AddYears(this.LicenseClassInfo.DefaultValidityLength);
+            license.Notes = Notes;
+            license.PaidFees = this.LicenseClassInfo.ClassFees;
+            license.IsActive = true;
+            license.IssueReason = clsLicense.EnIssueReason.FirstTime;
+            license.CreatedByUserID = CreatedByUserID;
+            if(license.Save())
+            {
+                this.SetCompleted();
+                return license.LicenseID;
+            }
+            else
+            {
+                return -1;
+            }
+
+        }
+
+        public int GetActiveLicenseID()
+        {
+            return clsLicense.GetActiveLicenseIDByPersonID(this.ApplicantPersonID, this.LicenseClassID);
+        }
+        public bool IsLicenseIssued()
+        {
+            return (GetActiveLicenseID() != -1);
         }
 
     }
