@@ -279,6 +279,7 @@ namespace DVLD_Business_Tier
         {
             return clsLicense.GetActiveLicenseIDByPersonID(this.ApplicantPersonID, this.LicenseClassID);
         }
+
         public bool IsLicenseIssued()
         {
             return (GetActiveLicenseID() != -1);
