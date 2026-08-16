@@ -9,12 +9,22 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_DataAccess_Tier", "DVL
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 	ProjectSection(SolutionItems) = preProject
-		Documentation\Business Class Pattern.md = Documentation\Business Class Pattern.md
-		Documentation\Data Access Layer Pattern.md = Documentation\Data Access Layer Pattern.md
 		Documentation\INDEX.md = Documentation\INDEX.md
 	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD Presentation Tier", "DVLD Presentation Tier\DVLD Presentation Tier.csproj", "{72140664-AF28-4599-BC04-F24F7CA6F61A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02 - Architecture", "02 - Architecture", "{842E0D83-7001-46B0-92AE-ED3491246F74}"
+	ProjectSection(SolutionItems) = preProject
+		Documentation\02 - Architecture\01 - Three-Tier Architecture.md = Documentation\02 - Architecture\01 - Three-Tier Architecture.md
+		Documentation\02 - Architecture\02 - Business Class Pattern.md = Documentation\02 - Architecture\02 - Business Class Pattern.md
+		Documentation\02 - Architecture\03 - Data Access Layer Pattern.md = Documentation\02 - Architecture\03 - Data Access Layer Pattern.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01 - System Understanding", "01 - System Understanding", "{CC903A0F-D11D-43CB-AD7C-6803DA267942}"
+	ProjectSection(SolutionItems) = preProject
+		Documentation\01 - System Understanding\System Overview.md = Documentation\01 - System Understanding\System Overview.md
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -37,6 +47,10 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{842E0D83-7001-46B0-92AE-ED3491246F74} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CC903A0F-D11D-43CB-AD7C-6803DA267942} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {037ABFE9-ABE1-4905-840C-8D3E03060CA6}
