@@ -1,4 +1,5 @@
-﻿using System;
+﻿using DVLD_SELF_Version.Login;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,9 +13,16 @@ namespace DVLD_SELF_Version
 {
     public partial class FrmMain : Form
     {
-        public FrmMain()
+        FrmLogin _frmLogin;
+        public FrmMain(FrmLogin frm)
         {
             InitializeComponent();
+            _frmLogin = frm;
+        }
+
+        private void FrmMain_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
