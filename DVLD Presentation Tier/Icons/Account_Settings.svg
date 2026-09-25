@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Account profile -->
+  <circle cx="94" cy="82" r="29" fill="#2D7FF9"/>
+  <path d="M48 157c6-37 86-37 92 0v20H48Z" fill="#2D7FF9"/>
+  <!-- Settings sliders -->
+  <path d="M145 72h70M145 111h70M145 150h70" stroke-width="8"/>
+  <circle cx="171" cy="72" r="10" fill="#20A36A"/>
+  <circle cx="194" cy="111" r="10" fill="#7445D8"/>
+  <circle cx="161" cy="150" r="10" fill="#2D7FF9"/>
+  <!-- Settings gear -->
+  <path d="M105 188l7 3 6-6 10 10-6 6 3 8 10 1v14l-10 1-3 8 6 6-10 10-6-6-8 3-1 10H89l-1-10-8-3-6 6-10-10 6-6-3-8-10-1v-14l10-1 3-8-6-6 10-10 6 6 8-3 1-10h14Z" fill="#FFFFFF"/>
+  <circle cx="96" cy="217" r="14" fill="#20A36A"/>
+</g></svg>

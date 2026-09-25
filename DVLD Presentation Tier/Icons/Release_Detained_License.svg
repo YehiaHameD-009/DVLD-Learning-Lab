@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- License card -->
+    <rect x="31" y="54" width="176" height="126" rx="14" fill="#FFFFFF"/>
+    <path d="M31 82h176" stroke="#2D7FF9" stroke-width="8"/>
+
+    <!-- Driver profile -->
+    <circle cx="67" cy="112" r="14" fill="#2D7FF9"/>
+    <path d="M48 143c4-17 34-17 38 0" fill="#2D7FF9" stroke="none"/>
+
+    <!-- License information -->
+    <path d="M101 108h75M101 128h57M101 148h66" stroke-width="6"/>
+
+    <!-- Detention lock -->
+    <rect x="133" y="151" width="51" height="42" rx="8" fill="#FFFFFF"/>
+    <path d="M144 151v-12c0-16 29-16 29 0v12" stroke="#123B66" stroke-width="7"/>
+    <circle cx="158.5" cy="169" r="4" fill="#123B66" stroke="none"/>
+    <path d="M158.5 173v8" stroke="#123B66" stroke-width="5"/>
+
+    <!-- Release arrow -->
+    <path d="M83 205c-20-5-34-22-34-43" stroke="#20A36A" stroke-width="8"/>
+    <path d="M49 162l-12 11-11-12" stroke="#20A36A" stroke-width="8"/>
+
+    <!-- Unlocked / released indicator -->
+    <circle cx="199" cy="185" r="31" fill="#20A36A"/>
+    <path d="M188 185l7 7 15-17" stroke="#FFFFFF" stroke-width="7"/>
+
+  </g>
+</svg>

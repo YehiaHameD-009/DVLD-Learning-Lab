@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using DVLD_Business_Tier;
 
 namespace DVLD_SELF_Version
 {
@@ -18,9 +19,92 @@ namespace DVLD_SELF_Version
         {
             InitializeComponent();
             _frmLogin = frm;
+            if (LicenseManager.UsageMode != LicenseUsageMode.Designtime)
+            {
+                applicationsToolStripMenuItem.Image = IconHelper.Load("Applications.svg", 60);
+                drivingLicenseServicesToolStripMenuItem.Image = IconHelper.Load("Driver_License_Services.svg", 50);
+                manageApplicationsToolStripMenuItem.Image = IconHelper.Load("manage_applications.svg", 50);
+                manageApplicationTypesToolStripMenuItem.Image = IconHelper.Load("Manage_Application_Types.svg", 50);
+                detainLicenseToolStripMenuItem.Image = IconHelper.Load("detained-driver-license.svg", 50);
+                manageTestTypesToolStripMenuItem.Image = IconHelper.Load("manage_test_types.svg", 50);
+                newDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("New_Driving_License.svg", 45);
+                replacementToolStripMenuItem.Image = IconHelper.Load("Replacement_Lost_or_Damaged_License.svg", 45);
+                renewDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Renew_Driving_License.svg", 45);
+                releaseDetainedToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License.svg", 45);
+                retakeTestsToolStripMenuItem.Image = IconHelper.Load("Retake_Test.svg", 45);
+                localDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Local_Driving_License.svg", 45);
+                internationalLicenseToolStripMenuItem.Image = IconHelper.Load("International_License.svg", 45);
+                localDrivingLicenseApplicationToolStripMenuItem.Image = IconHelper.Load("Local_Driving_License_Application.svg", 45);
+                internationalDrivingLicenseApplicationToolStripMenuItem.Image = IconHelper.Load("International_Driving_License_Application.svg", 45);
+                manageDetainedLicenseToolStripMenuItem.Image = IconHelper.Load("Manage_Detained_License.svg", 45);
+                detainLicenseToolStripMenuItem1.Image = IconHelper.Load("Detain_License.svg", 45);
+                releaseDetainedLicenseToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License_Alt.svg", 45);
+                peopleToolStripMenuItem.Image = IconHelper.Load("People.svg", 60);
+                driversToolStripMenuItem.Image = IconHelper.Load("Drivers.svg", 60);
+                usersToolStripMenuItem.Image = IconHelper.Load("Users.svg", 60);
+                accountSettingsToolStripMenuItem.Image = IconHelper.Load("Account_Settings.svg", 60);
+                currentUserInfoToolStripMenuItem.Image = IconHelper.Load("Current_User_Info_Alt.svg", 45);
+                changePasswordToolStripMenuItem.Image = IconHelper.Load("Change_Password.svg", 45);
+                signOutToolStripMenuItem.Image = IconHelper.Load("Sign_Out_Alt.svg", 45);
+            }
+        }
+        public FrmMain()
+        {
+            InitializeComponent();
+            if (LicenseManager.UsageMode != LicenseUsageMode.Designtime)
+            {
+                applicationsToolStripMenuItem.Image = IconHelper.Load("Applications.svg", 60);
+                drivingLicenseServicesToolStripMenuItem.Image = IconHelper.Load("Driver_License_Services.svg", 50);
+                manageApplicationsToolStripMenuItem.Image = IconHelper.Load("manage_applications.svg", 50);
+                manageApplicationTypesToolStripMenuItem.Image = IconHelper.Load("Manage_Application_Types.svg", 50);
+                detainLicenseToolStripMenuItem.Image = IconHelper.Load("detained-driver-license.svg", 50);
+                manageTestTypesToolStripMenuItem.Image = IconHelper.Load("manage_test_types.svg", 50);
+                newDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("New_Driving_License.svg", 45);
+                replacementToolStripMenuItem.Image = IconHelper.Load("Replacement_Lost_or_Damaged_License.svg", 45);
+                renewDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Renew_Driving_License.svg", 45);
+                releaseDetainedToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License.svg", 45);
+                retakeTestsToolStripMenuItem.Image = IconHelper.Load("Retake_Test.svg", 45);
+                localDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Local_Driving_License.svg", 45);
+                internationalLicenseToolStripMenuItem.Image = IconHelper.Load("International_License.svg", 45);
+                localDrivingLicenseApplicationToolStripMenuItem.Image = IconHelper.Load("Local_Driving_License_Application.svg", 45);
+                internationalDrivingLicenseApplicationToolStripMenuItem.Image = IconHelper.Load("International_Driving_License_Application.svg", 45);
+                manageDetainedLicenseToolStripMenuItem.Image = IconHelper.Load("Manage_Detained_License.svg", 45);
+                detainLicenseToolStripMenuItem1.Image = IconHelper.Load("Detain_License.svg", 45);
+                releaseDetainedLicenseToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License_Alt.svg", 45);
+                peopleToolStripMenuItem.Image = IconHelper.Load("People.svg", 60);
+                driversToolStripMenuItem.Image = IconHelper.Load("Drivers.svg", 60);
+                usersToolStripMenuItem.Image = IconHelper.Load("Users.svg", 60);
+                accountSettingsToolStripMenuItem.Image = IconHelper.Load("Account_Settings.svg", 60);
+                currentUserInfoToolStripMenuItem.Image = IconHelper.Load("Current_User_Info_Alt.svg", 45);
+                changePasswordToolStripMenuItem.Image = IconHelper.Load("Change_Password.svg", 45);
+                signOutToolStripMenuItem.Image = IconHelper.Load("Sign_Out_Alt.svg", 45);
+            }
+             
         }
 
         private void FrmMain_Load(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void localDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Not impelemented yet","step",MessageBoxButtons.OK,MessageBoxIcon.Hand);
+        }
+
+        private void usersToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void signOutToolStripMenuItem_Click(object sender, EventArgs e)
+        { 
+            //clsGlobal.CurrentUser = null;
+            //_frmLogin.Show();
+            //this.Close();
+        }
+
+        private void msMainMenu_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
         {
 
         }

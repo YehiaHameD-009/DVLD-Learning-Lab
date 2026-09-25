@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- International license document -->
+  <rect x="34" y="48" width="178" height="132" rx="14" fill="#FFFFFF"/>
+  <path d="M34 78h178" stroke="#2D7FF9" stroke-width="8"/>
+  <circle cx="72" cy="111" r="15" fill="#2D7FF9"/>
+  <path d="M52 144c4-18 36-18 40 0" fill="#2D7FF9" stroke="none"/>
+  <path d="M105 103h73M105 123h58M105 143h66" stroke-width="6"/>
+  <!-- Globe -->
+  <circle cx="79" cy="194" r="28" fill="#FFFFFF" stroke="#20A36A"/>
+  <path d="M51 194h56M79 166c12 12 12 44 0 56M79 166c-12 12-12 44 0 56" stroke="#20A36A" stroke-width="5"/>
+  <!-- International travel arrows -->
+  <path d="M119 195h64" stroke="#7445D8" stroke-width="7"/>
+  <path d="M169 183l14 12-14 12" stroke="#7445D8" stroke-width="7"/>
+  <path d="M183 166c-9-12-21-18-35-18" stroke="#2D7FF9" stroke-width="7"/>
+  <path d="M153 138l-6 10 12 4" stroke="#2D7FF9" stroke-width="7"/>
+  <!-- Small passport/world badge -->
+  <circle cx="196" cy="185" r="25" fill="#2D7FF9"/>
+  <path d="M183 185h26M196 172c7 7 7 19 0 26M196 172c-7 7-7 19 0 26" stroke="#FFFFFF" stroke-width="4"/>
+</g>
+</svg>

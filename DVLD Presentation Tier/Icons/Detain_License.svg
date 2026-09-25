@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- License -->
+  <rect x="31" y="62" width="194" height="126" rx="15" fill="#FFFFFF"/>
+  <path d="M31 92h194" stroke="#2D7FF9" stroke-width="8"/>
+  <circle cx="70" cy="126" r="15" fill="#2D7FF9"/>
+  <path d="M50 157c4-18 36-18 40 0" fill="#2D7FF9" stroke="none"/>
+  <path d="M105 119h85M105 138h65M105 157h74" stroke-width="6"/>
+
+  <!-- Detain barrier -->
+  <path d="M45 202h166" stroke="#D94A4A" stroke-width="8"/>
+  <path d="M72 202V177l112-55" stroke="#D94A4A" stroke-width="10"/>
+  <path d="M184 122l-7 17 18 3" stroke="#D94A4A" stroke-width="7"/>
+
+  <!-- Stop badge -->
+  <circle cx="191" cy="62" r="31" fill="#D94A4A"/>
+  <path d="M176 62h30" stroke="#FFFFFF" stroke-width="8"/>
+</g>
+</svg>

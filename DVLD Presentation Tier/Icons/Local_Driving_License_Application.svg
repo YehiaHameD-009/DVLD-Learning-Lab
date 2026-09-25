@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- Application sheet -->
+  <path d="M49 31h103l35 35v112c0 9-7 16-16 16H49c-9 0-16-7-16-16V47c0-9 7-16 16-16Z" fill="#FFFFFF"/>
+  <path d="M152 31v28c0 5 4 7 9 7h26" fill="#EAF2FF"/>
+
+  <!-- Applicant profile -->
+  <circle cx="78" cy="76" r="14" fill="#2D7FF9"/>
+  <path d="M58 108c4-18 36-18 40 0" fill="#2D7FF9" stroke="none"/>
+  <path d="M116 70h43M116 89h31" stroke-width="6"/>
+
+  <!-- Local application fields -->
+  <rect x="58" y="124" width="21" height="21" rx="4" fill="#FFFFFF"/>
+  <path d="M63 134l5 5 10-12" stroke="#20A36A" stroke-width="6"/>
+  <path d="M94 128h61M94 143h43" stroke-width="6"/>
+
+  <rect x="58" y="155" width="21" height="21" rx="4" fill="#FFFFFF"/>
+  <path d="M94 159h61M94 174h43" stroke-width="6"/>
+
+  <!-- Local road -->
+  <path d="M37 207h127" stroke="#2D7FF9" stroke-width="8"/>
+  <path d="M73 198h43l7 15H66Z" fill="#2D7FF9"/>
+  <circle cx="77" cy="214" r="6" fill="#FFFFFF"/>
+  <circle cx="112" cy="214" r="6" fill="#FFFFFF"/>
+
+  <!-- Local location badge -->
+  <path d="M184 139c-17 0-30 13-30 29 0 22 30 48 30 48s30-26 30-48c0-16-13-29-30-29Z" fill="#20A36A"/>
+  <circle cx="184" cy="168" r="10" fill="#FFFFFF"/>
+  <path d="M184 162v12" stroke="#20A36A" stroke-width="5"/>
+
+  <!-- Application arrow -->
+  <path d="M188 108h36" stroke="#2D7FF9" stroke-width="7"/>
+  <path d="M214 98l10 10-10 10" stroke="#2D7FF9" stroke-width="7"/>
+
+</g>
+</svg>

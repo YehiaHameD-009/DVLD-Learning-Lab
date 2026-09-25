@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Gear behind card -->
+  <path d="M188 30l7 4 7-6 12 12-6 7 4 8 10 1v17l-10 1-4 8 6 7-12 12-7-6-8 4-1 10h-17l-1-10-8-4-7 6-12-12 6-7-4-8-10-1V56l10-1 4-8-6-7 12-12 7 6 8-4 1-10h17Z" fill="#2D7FF9"/>
+  <circle cx="181" cy="65" r="17" fill="#FFFFFF"/>
+  <!-- License card -->
+  <rect x="35" y="70" width="174" height="119" rx="14" fill="#FFFFFF"/>
+  <rect x="35" y="70" width="174" height="25" rx="10" fill="#20A36A" stroke="none"/>
+  <!-- Profile -->
+  <circle cx="70" cy="123" r="16" fill="#2D7FF9"/>
+  <path d="M48 158c4-19 40-19 44 0" fill="#2D7FF9"/>
+  <!-- Card data -->
+  <path d="M104 119h72M104 137h56M104 155h64" stroke="#123B66" stroke-width="6"/>
+  <!-- Car -->
+  <path d="M51 174h39l-5-10H61Z" fill="#2D7FF9"/>
+  <circle cx="59" cy="176" r="5" fill="#FFFFFF"/>
+  <circle cx="82" cy="176" r="5" fill="#FFFFFF"/>
+  <!-- Service indicators -->
+  <circle cx="191" cy="183" r="30" fill="#FFFFFF"/>
+  <path d="M191 164v11M191 191v11M172 183h11M199 183h11M178 170l8 8M196 188l8 8M204 170l-8 8M186 188l-8 8" stroke="#7445D8" stroke-width="5"/>
+  <circle cx="191" cy="183" r="8" fill="#7445D8"/>
+</g></svg>

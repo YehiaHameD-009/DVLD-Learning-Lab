@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Key / release concept -->
+  <circle cx="72" cy="108" r="38" fill="#FFFFFF" stroke="#20A36A" stroke-width="8"/>
+  <circle cx="72" cy="108" r="13" fill="#20A36A"/>
+  <path d="M99 135l77 77M137 173l17-17M153 189l17-17" stroke="#20A36A" stroke-width="10"/>
+
+  <!-- License card -->
+  <rect x="103" y="38" width="119" height="86" rx="12" fill="#FFFFFF"/>
+  <path d="M103 62h119" stroke="#2D7FF9" stroke-width="7"/>
+  <circle cx="125" cy="88" r="10" fill="#2D7FF9"/>
+  <path d="M143 83h58M143 99h42" stroke-width="5"/>
+
+  <!-- Released check -->
+  <circle cx="193" cy="145" r="35" fill="#20A36A"/>
+  <path d="M178 145l10 10 21-24" stroke="#FFFFFF" stroke-width="8"/>
+
+  <!-- Upward release arrow -->
+  <path d="M38 190c-7-18-5-37 7-52" stroke="#2D7FF9" stroke-width="7"/>
+  <path d="M39 137l8 1-2 10" stroke="#2D7FF9" stroke-width="7"/>
+</g>
+</svg>

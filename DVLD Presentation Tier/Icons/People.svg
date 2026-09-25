@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- People group -->
+  <circle cx="92" cy="79" r="23" fill="#2D7FF9"/>
+  <path d="M52 137c5-31 75-31 80 0v24H52Z" fill="#2D7FF9"/>
+  <circle cx="163" cy="91" r="18" fill="#20A36A"/>
+  <path d="M134 139c4-24 57-27 72-3v20h-72Z" fill="#20A36A"/>
+  <circle cx="48" cy="101" r="15" fill="#7445D8"/>
+  <path d="M27 141c3-20 39-22 52-7v18H27Z" fill="#7445D8"/>
+  <!-- People management badge -->
+  <circle cx="196" cy="191" r="34" fill="#FFFFFF"/>
+  <path d="M181 191l10 10 21-23" stroke="#20A36A" stroke-width="8"/>
+</g></svg>

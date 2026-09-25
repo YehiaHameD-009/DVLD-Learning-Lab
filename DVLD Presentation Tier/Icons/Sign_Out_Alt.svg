@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- User silhouette -->
+  <circle cx="92" cy="78" r="24" fill="#2D7FF9"/>
+  <path d="M52 142c5-31 75-31 80 0v18H52Z" fill="#2D7FF9" stroke="none"/>
+
+  <!-- Session / logout panel -->
+  <rect x="112" y="46" width="103" height="142" rx="16" fill="#FFFFFF"/>
+  <path d="M132 72h61M132 94h43" stroke="#B9C7D5" stroke-width="6"/>
+
+  <!-- Exit portal -->
+  <path d="M165 112v45" stroke="#D94A4A" stroke-width="8"/>
+  <path d="M143 135h65" stroke="#D94A4A" stroke-width="9"/>
+  <path d="M191 113l23 22-23 22" stroke="#D94A4A" stroke-width="9"/>
+
+  <!-- Logout door / session boundary -->
+  <path d="M72 178h77" stroke="#20A36A" stroke-width="8"/>
+  <path d="M72 178V158" stroke="#20A36A" stroke-width="8"/>
+  <path d="M72 158h28" stroke="#20A36A" stroke-width="8"/>
+  <circle cx="91" cy="168" r="5" fill="#20A36A" stroke="none"/>
+
+  <!-- Signed-out indicator -->
+  <circle cx="197" cy="197" r="27" fill="#D94A4A"/>
+  <path d="M184 197h26" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="M197 187v20" stroke="#FFFFFF" stroke-width="7"/>
+
+</g>
+</svg>

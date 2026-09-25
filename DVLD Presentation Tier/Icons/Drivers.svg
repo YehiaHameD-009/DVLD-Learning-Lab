@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Steering wheel -->
+  <circle cx="128" cy="113" r="73" fill="#FFFFFF"/>
+  <circle cx="128" cy="113" r="19" fill="#2D7FF9"/>
+  <path d="M128 94V59M111 120L77 141M145 120l34 21" stroke="#2D7FF9" stroke-width="9"/>
+  <path d="M73 93c12-20 32-34 55-34s43 14 55 34" stroke="#20A36A" stroke-width="7"/>
+  <!-- Driver silhouette -->
+  <circle cx="128" cy="82" r="9" fill="#7445D8"/>
+  <path d="M110 104c4-14 32-14 36 0" stroke="#7445D8" stroke-width="7"/>
+  <!-- Road -->
+  <path d="M69 202h118" stroke="#123B66" stroke-width="8"/>
+  <path d="M118 177v17M138 177v17" stroke="#20A36A" stroke-width="7"/>
+  <path d="M128 179v12" stroke="#2D7FF9" stroke-width="5"/>
+</g></svg>

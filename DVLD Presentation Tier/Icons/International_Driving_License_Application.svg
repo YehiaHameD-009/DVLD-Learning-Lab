@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g fill="none" stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- International application card -->
+  <rect x="31" y="47" width="177" height="142" rx="15" fill="#FFFFFF"/>
+  <path d="M31 77h177" stroke="#7445D8" stroke-width="8"/>
+
+  <!-- Passport-style profile -->
+  <rect x="50" y="96" width="61" height="73" rx="8" fill="#EAF2FF"/>
+  <circle cx="80" cy="119" r="12" fill="#2D7FF9"/>
+  <path d="M64 146c3-14 29-14 32 0" fill="#2D7FF9" stroke="none"/>
+  <path d="M119 101h65M119 120h49M119 139h58M119 158h40" stroke-width="6"/>
+
+  <!-- International application stamp -->
+  <circle cx="180" cy="179" r="35" fill="#FFFFFF" stroke="#20A36A" stroke-width="7"/>
+  <circle cx="180" cy="179" r="23" fill="#20A36A"/>
+  <path d="M157 179h46M180 156c11 11 11 35 0 46M180 156c-11 11-11 35 0 46" stroke="#FFFFFF" stroke-width="5"/>
+
+  <!-- Air / travel route -->
+  <path d="M48 205c38 17 82 15 113-3" stroke="#2D7FF9" stroke-width="6" stroke-dasharray="8 8"/>
+  <path d="M156 194l10 8-13 4" stroke="#2D7FF9" stroke-width="6"/>
+
+  <!-- Airplane -->
+  <path d="M70 43l43 13-25 9-12 24-8-4 6-22-20-10Z" fill="#2D7FF9"/>
+
+  <!-- International arrows -->
+  <path d="M142 29c30 0 55 14 69 38" stroke="#20A36A" stroke-width="7"/>
+  <path d="M202 65l10 3-1-11" stroke="#20A36A" stroke-width="7"/>
+
+</g>
+</svg>

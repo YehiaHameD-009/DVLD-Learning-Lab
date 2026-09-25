@@ -32,6 +32,7 @@
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
             this.Welcome = new System.Windows.Forms.Label();
             this.ProgramAdviLogo = new System.Windows.Forms.Label();
+            this.ShowPasswordIcon = new System.Windows.Forms.Button();
             this.LoginIcon = new System.Windows.Forms.Label();
             this.PasswordIcon = new System.Windows.Forms.Label();
             this.UserNameIcon = new System.Windows.Forms.Label();
@@ -65,6 +66,7 @@
             // splitContainer1.Panel2
             // 
             this.splitContainer1.Panel2.BackColor = System.Drawing.SystemColors.Control;
+            this.splitContainer1.Panel2.Controls.Add(this.ShowPasswordIcon);
             this.splitContainer1.Panel2.Controls.Add(this.LoginIcon);
             this.splitContainer1.Panel2.Controls.Add(this.PasswordIcon);
             this.splitContainer1.Panel2.Controls.Add(this.UserNameIcon);
@@ -76,6 +78,7 @@
             this.splitContainer1.Panel2.Controls.Add(this.UserNamelbl);
             this.splitContainer1.Panel2.Controls.Add(this.loginlbl);
             this.splitContainer1.Panel2.Controls.Add(this.Closebtn);
+            this.splitContainer1.Panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.splitContainer1_Panel2_Paint);
             this.splitContainer1.Size = new System.Drawing.Size(803, 543);
             this.splitContainer1.SplitterDistance = 394;
             this.splitContainer1.SplitterWidth = 5;
@@ -100,6 +103,16 @@
             this.ProgramAdviLogo.Size = new System.Drawing.Size(230, 261);
             this.ProgramAdviLogo.TabIndex = 0;
             this.ProgramAdviLogo.Text = "label1";
+            // 
+            // ShowPasswordIcon
+            // 
+            this.ShowPasswordIcon.BackColor = System.Drawing.Color.White;
+            this.ShowPasswordIcon.Location = new System.Drawing.Point(327, 243);
+            this.ShowPasswordIcon.Name = "ShowPasswordIcon";
+            this.ShowPasswordIcon.Size = new System.Drawing.Size(25, 23);
+            this.ShowPasswordIcon.TabIndex = 11;
+            this.ShowPasswordIcon.UseVisualStyleBackColor = false;
+            this.ShowPasswordIcon.Click += new System.EventHandler(this.ShowPasswordIcon_Click_1);
             // 
             // LoginIcon
             // 
@@ -202,7 +215,7 @@
             // Closebtn
             // 
             this.Closebtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.Closebtn.Location = new System.Drawing.Point(354, 8);
+            this.Closebtn.Location = new System.Drawing.Point(351, 8);
             this.Closebtn.Margin = new System.Windows.Forms.Padding(4);
             this.Closebtn.Name = "Closebtn";
             this.Closebtn.Size = new System.Drawing.Size(38, 37);
@@ -248,5 +261,6 @@
         private System.Windows.Forms.Label LoginIcon;
         private System.Windows.Forms.Label ProgramAdviLogo;
         private System.Windows.Forms.Label Welcome;
+        private System.Windows.Forms.Button ShowPasswordIcon;
     }
 }

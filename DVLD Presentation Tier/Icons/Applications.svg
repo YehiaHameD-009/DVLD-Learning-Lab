@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<g stroke="#123B66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Folder -->
+  <path d="M31 70h58l13 14h123c8 0 14 6 14 14v104c0 9-7 16-16 16H31c-9 0-16-7-16-16V86c0-9 7-16 16-16Z" fill="#FFFFFF"/>
+  <path d="M15 93h224v109c0 9-7 16-16 16H31c-9 0-16-7-16-16Z" fill="#6BA3F8"/>
+  <!-- Application document -->
+  <path d="M70 30h86l31 31v88c0 8-6 14-14 14H70c-8 0-14-6-14-14V44c0-8 6-14 14-14Z" fill="#FFFFFF"/>
+  <path d="M156 30v25c0 4 3 6 7 6h24" fill="#B9D6F2"/>
+  <!-- Profile -->
+  <circle cx="92" cy="75" r="12" fill="#2D7FF9"/>
+  <path d="M74 104c3-15 33-15 36 0" fill="#2D7FF9"/>
+  <path d="M119 72h46M119 91h37" stroke="#123B66" stroke-width="6"/>
+  <!-- Application grid badge -->
+  <circle cx="183" cy="181" r="31" fill="#FFFFFF"/>
+  <rect x="168" y="166" width="11" height="11" rx="2" fill="#2D7FF9"/>
+  <rect x="185" y="166" width="11" height="11" rx="2" fill="#2D7FF9"/>
+  <rect x="168" y="183" width="11" height="11" rx="2" fill="#2D7FF9"/>
+  <rect x="185" y="183" width="11" height="11" rx="2" fill="#2D7FF9"/>
+</g></svg>

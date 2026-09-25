@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <style>
+      .navy { stroke:#123B66; }
+      .line { fill:none; stroke:#123B66; stroke-width:7; stroke-linecap:round; stroke-linejoin:round; }
+    </style>
+  </defs>
+
+  <!-- Test-type document -->
+  <path d="M38 24h112l42 42v137c0 10-8 18-18 18H38c-10 0-18-8-18-18V42c0-10 8-18 18-18Z"
+        fill="#FFFFFF" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Folded corner -->
+  <path d="M150 24v36c0 5 4 9 9 9h33" fill="#B9D6F2" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Test type rows -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Driving test -->
+    <path d="M43 91h15l6-13h28l7 13h13l5 7v15H38V98l5-7Z"
+          fill="#2D7FF9"/>
+    <circle cx="54" cy="111" r="7" fill="#FFFFFF"/>
+    <circle cx="102" cy="111" r="7" fill="#FFFFFF"/>
+    <path d="M69 91h20" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M130 103h34" stroke="#7A92A9" stroke-width="8"/>
+
+    <!-- Vision test -->
+    <path d="M40 151c15-22 43-22 58 0-15 22-43 22-58 0Z"
+          fill="#FFFFFF" stroke="#20A36A" stroke-width="7"/>
+    <circle cx="69" cy="151" r="10" fill="#20A36A"/>
+    <path d="M130 151h34" stroke="#7A92A9" stroke-width="8"/>
+
+    <!-- Medical test -->
+    <path d="M50 192v10c0 13 8 21 19 21s19-8 19-21v-10"
+          fill="none" stroke="#6B3FD1" stroke-width="7"/>
+    <path d="M50 192v-9M88 192v-9" stroke="#6B3FD1" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="69" cy="226" r="7" fill="#6B3FD1"/>
+    <path d="M130 201h34" stroke="#7A92A9" stroke-width="8"/>
+  </g>
+
+  <!-- Management branches -->
+  <path d="M176 105h18v-25h18" class="line"/>
+  <path d="M176 151h38" class="line"/>
+  <path d="M176 197h18v25h18" class="line"/>
+
+  <!-- Category cards -->
+  <g stroke="#123B66" stroke-width="7">
+    <rect x="208" y="62" width="42" height="42" rx="10" fill="#2D7FF9"/>
+    <rect x="208" y="130" width="42" height="42" rx="10" fill="#35C879"/>
+    <rect x="208" y="198" width="42" height="42" rx="10" fill="#7445D8"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
+    <path d="M220 78h18M220 88h18"/>
+    <path d="M220 146h18M220 156h18"/>
+    <path d="M220 214h18M220 224h18"/>
+  </g>
+
+  <!-- Management gear -->
+  <g transform="translate(145 192)">
+    <path d="M0-31l9 4 7-7 9 9-7 7 4 9 11 1v13l-11 1-4 9 7 7-9 9-7-7-9 4-1 11h-13l-1-11-9-4-7 7-9-9 7-7-4-9-11-1v-13l11-1 4-9-7-7 9-9 7 7 9-4 1-11h13l1 11Z"
+          fill="#FDBA2D" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="13" fill="#FFFFFF" stroke="#123B66" stroke-width="7"/>
+  </g>
+</svg>
