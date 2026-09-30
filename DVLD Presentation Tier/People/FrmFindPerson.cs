@@ -12,9 +12,19 @@ namespace DVLD_SELF_Version.People
 {
     public partial class FrmFindPerson : Form
     {
+
+        public delegate void DataBackEventHandler(object sender, int PersonID);
+
+        public event DataBackEventHandler DataBack;
+
         public FrmFindPerson()
         {
             InitializeComponent();
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            DataBack?.Invoke(this, ctrlPersonCardWithFilter1.PersonID);
         }
     }
 }

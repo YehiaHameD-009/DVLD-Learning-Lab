@@ -1,4 +1,6 @@
-﻿using DVLD_SELF_Version.Login;
+﻿using DVLD_Business_Tier;
+using DVLD_SELF_Version.Login;
+using DVLD_SELF_Version.People;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,7 +10,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using DVLD_Business_Tier;
 
 namespace DVLD_SELF_Version
 {
@@ -107,6 +108,12 @@ namespace DVLD_SELF_Version
         private void msMainMenu_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
         {
 
+        }
+
+        private void peopleToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form frm = new FrmListPeople();
+            frm.ShowDialog();
         }
     }
 }

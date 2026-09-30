@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#315FAE"/>
+      <stop offset="1" stop-color="#142B63"/>
+    </linearGradient>
+    <linearGradient id="tie" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#4AA3FF"/>
+      <stop offset="1" stop-color="#1768D5"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE4CB"/>
+      <stop offset="1" stop-color="#EFA878"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF7FF"/>
+      <stop offset="1" stop-color="#9ED3FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F7FA"/>
+      <stop offset=".45" stop-color="#9AA5B1"/>
+      <stop offset="1" stop-color="#4B5563"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Profile/document -->
+  <g transform="translate(145 48)">
+    <rect x="0" y="0" width="82" height="112" rx="12" fill="#F8FBFF" stroke="#B8C6D8" stroke-width="5"/>
+    <rect x="12" y="14" width="28" height="31" rx="7" fill="#DCEEFF"/>
+    <circle cx="26" cy="23" r="7" fill="#4B91E8"/>
+    <path d="M16 40c2-8 18-8 20 0" fill="#4B91E8"/>
+    <rect x="47" y="17" width="25" height="6" rx="3" fill="#4B91E8"/>
+    <rect x="47" y="29" width="21" height="5" rx="2.5" fill="#B9C6D5"/>
+    <rect x="47" y="39" width="24" height="5" rx="2.5" fill="#B9C6D5"/>
+    <rect x="12" y="57" width="60" height="6" rx="3" fill="#4B91E8"/>
+    <rect x="12" y="70" width="50" height="5" rx="2.5" fill="#B9C6D5"/>
+    <rect x="12" y="81" width="56" height="5" rx="2.5" fill="#B9C6D5"/>
+    <rect x="12" y="95" width="37" height="5" rx="2.5" fill="#B9C6D5"/>
+  </g>
+
+  <!-- Person -->
+  <g>
+    <!-- head -->
+    <path d="M61 69c0-25 17-42 41-42s41 17 41 42v13c0 23-17 38-41 38S61 105 61 82z" fill="url(#skin)"/>
+    <!-- hair -->
+    <path d="M59 70c2-27 19-45 43-45 18 0 32 9 39 25-11-6-21-8-32-6-15 2-26 12-36 25z" fill="#121722"/>
+    <path d="M64 50c10-15 22-21 39-21 10 0 19 3 27 9-15-4-30-1-43 9z" fill="#2B3340" opacity=".7"/>
+    <!-- neck -->
+    <path d="M89 112h25v25H89z" fill="url(#skin)"/>
+    <!-- shirt -->
+    <path d="M81 123l20 17 20-17 20 9 20 58H41l20-58z" fill="#FFFFFF"/>
+    <!-- suit -->
+    <path d="M81 123l20 17-18 21-10-25-17 9-16 45h43l-3-45z" fill="url(#suit)"/>
+    <path d="M121 123l-20 17 18 21 10-25 17 9 16 45h-43l3-45z" fill="url(#suit)"/>
+    <!-- tie -->
+    <path d="M96 136h8l7 14-11 34-11-34z" fill="url(#tie)"/>
+    <path d="M94 132h12l-2 8h-8z" fill="#256FCE"/>
+    <!-- suit highlights -->
+    <path d="M65 139l-13 8-12 38h11l15-32z" fill="#5B84C5" opacity=".45"/>
+    <path d="M139 139l13 8 12 38h-11l-15-32z" fill="#5B84C5" opacity=".28"/>
+  </g>
+
+  <!-- Magnifying glass -->
+  <g>
+    <circle cx="171" cy="157" r="38" fill="url(#metal)"/>
+    <circle cx="171" cy="157" r="30" fill="#F5FAFF"/>
+    <circle cx="171" cy="157" r="26" fill="url(#glass)" stroke="#2474C9" stroke-width="3"/>
+    <ellipse cx="161" cy="146" rx="12" ry="7" transform="rotate(-35 161 146)" fill="#FFFFFF" opacity=".65"/>
+    <path d="M199 185l13 13" stroke="#66717D" stroke-width="13" stroke-linecap="round"/>
+    <path d="M205 191l15 15" stroke="#222A33" stroke-width="11" stroke-linecap="round"/>
+    <path d="M205 190l10 10" stroke="#4B5563" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -52,14 +52,8 @@ namespace DVLD_SELF_Version.People.Controls
             }
         }
         public ctrlPersonCardWithFilter()
-        {
-            InitializeComponent();
-            if (LicenseManager.UsageMode != LicenseUsageMode.Designtime)
-            {
-                btnFind.Image = IconHelper.Load("Search_Person_30.svg", 25);
-                btnAdd.Image = IconHelper.Load("Add_Person_40.svg", 23);
-            }
-       
+        {        
+            InitializeComponent();                           
         }
 
         private int _PersonID = -1;
@@ -78,10 +72,10 @@ namespace DVLD_SELF_Version.People.Controls
         {
             switch (cbFilterBy.Text)
             {
-                case "PersonID":
+                case "Person ID":
                     ctrlPersonCard1.LoadPersonInfo(int.Parse(txtFilterValue.Text));
                     break;
-                case "NationalNo":
+                case "National No.":
                     ctrlPersonCard1.LoadPersonInfo(txtFilterValue.Text);
                     break;
                 default:
@@ -134,8 +128,16 @@ namespace DVLD_SELF_Version.People.Controls
 
         private void ctrlPersonCardWithFilter_Load(object sender, EventArgs e)
         {
+
             cbFilterBy.SelectedIndex = 0;
             txtFilterValue.Focus();
+
+            if (DesignMode)
+                return;
+            
+             btnFind.Image = IconHelper.Load("Search_Person_30.svg", 25);
+             btnAdd.Image = IconHelper.Load("Add_Person_40.svg", 23);
+           
         }
 
         private void txtFilterValue_Validating(object sender, CancelEventArgs e)
@@ -158,7 +160,7 @@ namespace DVLD_SELF_Version.People.Controls
                 btnFind.PerformClick();
             }
 
-            if (cbFilterBy.Text == "PersonID")
+            if (cbFilterBy.Text == "Person ID")
             {
                 e.Handled = !char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar);
             }
@@ -168,5 +170,7 @@ namespace DVLD_SELF_Version.People.Controls
         {
             txtFilterValue.Focus();
         }
+
+       
     }
 }

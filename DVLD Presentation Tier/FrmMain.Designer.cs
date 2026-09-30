@@ -113,7 +113,6 @@
             this.drivingLicenseServicesToolStripMenuItem.Name = "drivingLicenseServicesToolStripMenuItem";
             this.drivingLicenseServicesToolStripMenuItem.Size = new System.Drawing.Size(290, 70);
             this.drivingLicenseServicesToolStripMenuItem.Text = "Driving License Services";
-            this.drivingLicenseServicesToolStripMenuItem.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             // 
             // newDrivingLicenseToolStripMenuItem
             // 
@@ -295,6 +294,7 @@
             this.peopleToolStripMenuItem.Name = "peopleToolStripMenuItem";
             this.peopleToolStripMenuItem.Size = new System.Drawing.Size(182, 63);
             this.peopleToolStripMenuItem.Text = "&People";
+            this.peopleToolStripMenuItem.Click += new System.EventHandler(this.peopleToolStripMenuItem_Click);
             // 
             // driversToolStripMenuItem
             // 

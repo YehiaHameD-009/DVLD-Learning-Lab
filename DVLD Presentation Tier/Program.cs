@@ -20,7 +20,7 @@ namespace DVLD_SELF_Version
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FrmAddUpdatePerson());
+            Application.Run(new FrmMain());
         }
     }
 }

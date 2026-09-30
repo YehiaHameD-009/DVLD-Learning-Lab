@@ -126,7 +126,7 @@ namespace DVLD_DataAccess_Tier
                     LastName = (string)reader["LastName"];
                     NationalNo = (string)reader["NationalNo"];
                     DateOfBirth = (DateTime)reader["DateOfBirth"];
-                    Gendor = (short)reader["Gendor"];
+                    Gendor = (byte)reader["Gendor"];
                     Phone = (string)reader["Phone"];
 
                     if (reader["Email"] != DBNull.Value)
@@ -158,8 +158,8 @@ namespace DVLD_DataAccess_Tier
             }
             catch (Exception ex)
             {
-                // Console.WriteLine("Erorr" + ex.Message);
-                isFound = false;
+                //isFound = false;
+                throw;
             }
             finally
             {
@@ -205,7 +205,7 @@ namespace DVLD_DataAccess_Tier
 
                     LastName = (string)reader["LastName"];
                     DateOfBirth = (DateTime)reader["DateOfBirth"];
-                    Gendor = (short)reader["Gendor"];
+                    Gendor = (byte)reader["Gendor"];
                     Phone = (string)reader["Phone"];
 
                     if (reader["Email"] != DBNull.Value)
@@ -236,7 +236,7 @@ namespace DVLD_DataAccess_Tier
             }
             catch (Exception ex)
             {
-                //Console.WriteLine("Erorr" + ex.Message);
+                
                 isFound = false;
             }
             finally
@@ -448,7 +448,7 @@ namespace DVLD_DataAccess_Tier
               People.NationalityCountryID, Countries.CountryName, People.ImagePath
               FROM            People INNER JOIN
                          Countries ON People.NationalityCountryID = Countries.CountryID
-                ORDER BY People.FirstName"";";
+                ORDER BY People.FirstName;";
 
             SqlCommand command = new SqlCommand(query, connection);
             try
@@ -465,6 +465,7 @@ namespace DVLD_DataAccess_Tier
             catch (Exception ex)
             {
                 // Console.WriteLine("Error: " + ex.Message);
+                throw;
             }
             finally
             {

@@ -7,8 +7,14 @@ public static class IconHelper
 {
     public static Image Load(string iconName, int size)
     {
+        DirectoryInfo baseDirectory =
+            new DirectoryInfo(AppDomain.CurrentDomain.BaseDirectory);
+
+        string projectFolder =
+            baseDirectory.Parent.Parent.FullName;
+
         string iconPath = Path.Combine(
-            AppDomain.CurrentDomain.BaseDirectory,
+            projectFolder,
             "Icons",
             iconName
         );
@@ -17,6 +23,6 @@ public static class IconHelper
 
         svg.Color = new SvgColourServer(Color.Black);
 
-        return svg.Draw(size,size);
+        return svg.Draw(size, size);
     }
 }

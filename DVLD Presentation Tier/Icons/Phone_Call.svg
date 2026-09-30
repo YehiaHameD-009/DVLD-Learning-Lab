@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3979D6"/><stop offset="1" stop-color="#123B7A"/>
+  </linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFE5CC"/><stop offset="1" stop-color="#F0A675"/>
+  </linearGradient>
+  <linearGradient id="tie" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4AA3FF"/><stop offset="1" stop-color="#1263D0"/>
+  </linearGradient>
+  <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8CF24A"/><stop offset=".5" stop-color="#35D51E"/><stop offset="1" stop-color="#129C18"/>
+  </linearGradient>
+</defs>
+
+<!-- Person -->
+<path d="M61 72c2-25 18-42 42-42s40 17 40 42v13c0 23-16 38-40 38S61 108 61 85z" fill="url(#skin)"/>
+<path d="M59 71c2-27 19-45 43-45 18 0 32 9 39 25-11-6-21-8-32-6-15 2-26 12-36 25z" fill="#111722"/>
+<path d="M89 112h26v25H89z" fill="url(#skin)"/>
+
+<!-- Shirt -->
+<path d="M80 123l22 18 22-18 20 10 20 59H40l20-59z" fill="#fff"/>
+
+<!-- Suit -->
+<path d="M80 123l22 18-18 22-10-26-18 10-16 53h43l-3-46z" fill="url(#suit)"/>
+<path d="M124 123l-22 18 18 22 10-26 18 10 16 53h-43l3-46z" fill="url(#suit)"/>
+
+<!-- Tie -->
+<path d="M97 135h9l7 15-12 36-12-36z" fill="url(#tie)"/>
+<path d="M95 131h13l-2 8H97z" fill="#246FD0"/>
+
+<!-- Suit highlights -->
+<path d="M65 139l-13 9-12 44h12l16-36z" fill="#6A9BE4" opacity=".4"/>
+<path d="M139 139l13 9 12 44h-12l-16-36z" fill="#6A9BE4" opacity=".25"/>
+
+<!-- Phone handset -->
+<g transform="rotate(-38 181 165)">
+  <path d="M157 92
+           C148 88 140 93 137 103
+           L132 122
+           C130 130 134 136 141 139
+           L154 145
+           C160 148 164 154 164 161
+           L164 175
+           C164 183 169 188 177 189
+           L196 191
+           C205 192 211 185 209 176
+           L205 158
+           C203 150 197 147 190 149
+           L181 152
+           C176 153 171 150 169 146
+           L165 135
+           C163 130 164 125 168 121
+           L175 114
+           C180 109 179 101 174 97z"
+        fill="url(#phone)" stroke="#178A18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M146 103c-3 8-5 15-5 23" fill="none" stroke="#D9FFB5" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+  <path d="M181 159c7-3 13-2 17 2" fill="none" stroke="#B8FF8A" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</g>
+
+<!-- Call waves -->
+<g fill="none" stroke="#35C92A" stroke-linecap="round">
+  <path d="M197 75c17 11 27 28 29 47" stroke-width="9"/>
+  <path d="M211 58c23 15 37 38 39 64" stroke-width="7"/>
+</g>
+</svg>

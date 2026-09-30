@@ -136,6 +136,12 @@
     <EmbeddedResource Include="People\FrmAddUpdatePerson.resx">
       <DependentUpon>FrmAddUpdatePerson.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="People\FrmFindPerson.resx">
+      <DependentUpon>FrmFindPerson.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\FrmListPeople.resx">
+      <DependentUpon>FrmListPeople.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="People\FrmShowPersonInfo.resx">
       <DependentUpon>FrmShowPersonInfo.cs</DependentUpon>
     </EmbeddedResource>
@@ -172,137 +178,58 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <Content Include="Icons\Account_Settings.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Address.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Add_Person_40.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Applications.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Change_Password.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Close_Button.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Country.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Current_User_Info_Alt.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Date_of_Birth.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\detained-driver-license.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Detain_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Drivers.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Driver_License_Services.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Email.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\eye.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
+    <Content Include="Icons\Account_Settings.svg" />
+    <Content Include="Icons\Address.svg" />
+    <Content Include="Icons\Add_Person_40.svg" />
+    <Content Include="Icons\Applications.svg" />
+    <Content Include="Icons\Change_Password.svg" />
+    <Content Include="Icons\Close_Button.svg" />
+    <Content Include="Icons\Country.svg" />
+    <Content Include="Icons\Current_User_Info_Alt.svg" />
+    <Content Include="Icons\Date_of_Birth.svg" />
+    <Content Include="Icons\Delete_Person.svg" />
+    <Content Include="Icons\detained-driver-license.svg" />
+    <Content Include="Icons\Detain_License.svg" />
+    <Content Include="Icons\Drivers.svg" />
+    <Content Include="Icons\Driver_License_Services.svg" />
+    <Content Include="Icons\Edit_Person.svg" />
+    <Content Include="Icons\Email.svg" />
+    <Content Include="Icons\eye.svg" />
     <Content Include="Icons\Female 512.png" />
-    <Content Include="Icons\Gender.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\International_Driving_License_Application.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\International_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Local_Driving_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Local_Driving_License_Application.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\login-2.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
+    <Content Include="Icons\Gender.svg" />
+    <Content Include="Icons\International_Driving_License_Application.svg" />
+    <Content Include="Icons\International_License.svg" />
+    <Content Include="Icons\Local_Driving_License.svg" />
+    <Content Include="Icons\Local_Driving_License_Application.svg" />
+    <Content Include="Icons\login-2.svg" />
     <Content Include="Icons\Male 512.png" />
-    <Content Include="Icons\manage_applications.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Manage_Application_Types.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Manage_Detained_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\manage_test_types.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Name.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\National.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\New_Driving_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\password-user.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\People.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Person_ID.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Phone.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Release_Detained_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Release_Detained_License_Alt.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Renew_Driving_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Replacement_Lost_or_Damaged_License.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Retake_Test.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Save_Button.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Search_Person_30.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Sign_Out_Alt.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\user-edit.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\Users.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Icons\x-mark.svg">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
+    <Content Include="Icons\manage_applications.svg" />
+    <Content Include="Icons\Manage_Application_Types.svg" />
+    <Content Include="Icons\Manage_Detained_License.svg" />
+    <Content Include="Icons\Manage_People.svg" />
+    <Content Include="Icons\manage_test_types.svg" />
+    <Content Include="Icons\Name.svg" />
+    <Content Include="Icons\National.svg" />
+    <Content Include="Icons\New_Driving_License.svg" />
+    <Content Include="Icons\password-user.svg" />
+    <Content Include="Icons\People.svg" />
+    <Content Include="Icons\Person_ID.svg" />
+    <Content Include="Icons\Phone.svg" />
+    <Content Include="Icons\Phone_Call.svg" />
+    <Content Include="Icons\Release_Detained_License.svg" />
+    <Content Include="Icons\Release_Detained_License_Alt.svg" />
+    <Content Include="Icons\Renew_Driving_License.svg" />
+    <Content Include="Icons\Replacement_Lost_or_Damaged_License.svg" />
+    <Content Include="Icons\Retake_Test.svg" />
+    <Content Include="Icons\Save_Button.svg" />
+    <Content Include="Icons\Search_Person_30.svg" />
+    <Content Include="Icons\Send_Email.svg" />
+    <Content Include="Icons\Show_Person_Details.svg" />
+    <Content Include="Icons\Sign_Out_Alt.svg" />
+    <Content Include="Icons\user-edit.svg" />
+    <Content Include="Icons\Users.svg" />
+    <Content Include="Icons\x-mark.svg" />
+    <Content Include="People\Images\eda44e60-f942-4572-8706-0569fdecfdca.jpeg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
