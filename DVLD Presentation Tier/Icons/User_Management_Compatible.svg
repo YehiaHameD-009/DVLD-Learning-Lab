@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>User Management</title>
+
+  <!-- Left user -->
+  <circle cx="55" cy="78" r="25" fill="#F6C29B"/>
+  <path d="M31 75 C33 52 47 42 61 43 C76 44 85 55 86 72 C76 64 66 61 56 64 C46 66 39 72 31 75Z" fill="#26344A"/>
+  <path d="M12 154 C15 128 31 113 55 113 C79 113 95 128 98 154 L98 181 L12 181 Z" fill="#28B84A"/>
+  <path d="M43 113 L55 127 L67 113" fill="#FFFFFF"/>
+
+  <!-- Right user -->
+  <circle cx="201" cy="79" r="25" fill="#F6C29B"/>
+  <path d="M177 75 C179 52 193 42 207 43 C222 44 231 55 232 72 C222 64 212 61 202 64 C192 66 185 72 177 75Z" fill="#6B351D"/>
+  <path d="M158 154 C161 128 177 113 201 113 C225 113 241 128 244 154 L244 181 L158 181 Z" fill="#E94D91"/>
+  <path d="M189 113 L201 127 L213 113" fill="#FFFFFF"/>
+
+  <!-- Main administrator -->
+  <circle cx="128" cy="70" r="34" fill="#F6C29B"/>
+  <path d="M94 67 C96 37 114 24 132 25 C151 26 164 39 166 61 C154 51 143 48 130 51 C116 54 105 61 94 67Z" fill="#6A351D"/>
+  <path d="M72 190 C75 151 96 127 128 127 C160 127 181 151 184 190 L184 218 L72 218 Z" fill="#247FE5"/>
+  <path d="M108 128 L128 151 L148 128 L141 169 L115 169 Z" fill="#FFFFFF"/>
+  <path d="M115 169 L128 151 L141 169 L136 201 L120 201 Z" fill="#1767C4"/>
+
+  <!-- User management panel -->
+  <rect x="18" y="165" width="142" height="69" rx="10" fill="#EAF2FA" stroke="#607B94" stroke-width="3"/>
+
+  <!-- First user row -->
+  <circle cx="35" cy="185" r="7" fill="#247FE5"/>
+  <path d="M27 199 C28 191 42 191 43 199 Z" fill="#247FE5"/>
+  <rect x="49" y="179" width="39" height="5" rx="2" fill="#7C94AA"/>
+  <rect x="49" y="188" width="29" height="4" rx="2" fill="#B0C0CF"/>
+
+  <!-- Second user row -->
+  <circle cx="35" cy="211" r="7" fill="#247FE5"/>
+  <path d="M27 225 C28 217 42 217 43 225 Z" fill="#247FE5"/>
+  <rect x="49" y="205" width="39" height="5" rx="2" fill="#7C94AA"/>
+  <rect x="49" y="214" width="29" height="4" rx="2" fill="#B0C0CF"/>
+
+  <!-- Active toggles -->
+  <rect x="101" y="176" width="45" height="17" rx="8" fill="#24B93D"/>
+  <circle cx="137" cy="184.5" r="6" fill="#FFFFFF"/>
+  <rect x="101" y="202" width="45" height="17" rx="8" fill="#24B93D"/>
+  <circle cx="137" cy="210.5" r="6" fill="#FFFFFF"/>
+
+  <!-- Management gear -->
+  <path d="M207 143
+           L212 153 L221 156 L230 151 L237 158 L232 167
+           L236 176 L247 181 L245 191 L234 193 L230 203
+           L235 212 L228 219 L219 214 L210 218 L207 229
+           L197 229 L193 218 L184 214 L175 219 L168 212
+           L173 203 L169 193 L158 191 L160 181 L171 176
+           L175 167 L170 158 L177 151 L186 156 L195 153 L199 143 Z"
+        fill="#DCE6EE" stroke="#587188" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="203" cy="186" r="21" fill="#F2F6F9" stroke="#71879B" stroke-width="4"/>
+  <circle cx="203" cy="186" r="9" fill="#4C6A82"/>
+
+  <!-- Small management badge -->
+  <circle cx="224" cy="135" r="10" fill="#247FE5" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M224 130 L224 140 M219 135 L229 135" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

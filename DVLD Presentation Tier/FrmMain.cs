@@ -1,6 +1,7 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Login;
 using DVLD_SELF_Version.People;
+using DVLD_SELF_Version.User;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -85,7 +86,8 @@ namespace DVLD_SELF_Version
 
         private void FrmMain_Load(object sender, EventArgs e)
         {
-           
+            this.BackColor = Color.White;
+            this.Refresh();
         }
 
         private void localDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
@@ -95,25 +97,33 @@ namespace DVLD_SELF_Version
 
         private void usersToolStripMenuItem_Click(object sender, EventArgs e)
         {
-
+            Form frm1 = new FrmListUsers();
+            frm1.ShowDialog();
         }
 
         private void signOutToolStripMenuItem_Click(object sender, EventArgs e)
         { 
-            //clsGlobal.CurrentUser = null;
-            //_frmLogin.Show();
-            //this.Close();
-        }
-
-        private void msMainMenu_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
-        {
-
+            clsGlobal.CurrentUser = null;
+            _frmLogin.Show();
+            this.Close();
         }
 
         private void peopleToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Form frm = new FrmListPeople();
             frm.ShowDialog();
+        }
+
+        private void currentUserInfoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmUserInfo frm = new FrmUserInfo(clsGlobal.CurrentUser.UserID);
+            frm.ShowDialog();
+        }
+
+        private void changePasswordToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmChangePassword Frm1 = new FrmChangePassword(clsGlobal.CurrentUser.UserID);
+            Frm1.ShowDialog();
         }
     }
 }

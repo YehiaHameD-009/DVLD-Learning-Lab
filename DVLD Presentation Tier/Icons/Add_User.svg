@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Add User</title>
+
+  <!-- User -->
+  <circle cx="105" cy="78" r="31" fill="#F6C29B"/>
+  <path d="M75 75 C77 47 93 32 112 33 C128 34 140 44 145 59
+           C134 53 124 51 113 54 C99 57 88 65 75 75Z" fill="#243247"/>
+
+  <path d="M48 192 C51 158 71 136 104 136 C137 136 157 158 160 192
+           L160 217 L48 217 Z" fill="#247FE5"/>
+
+  <!-- Collar -->
+  <path d="M82 137 L104 157 L126 137 L120 164 L104 177 L88 164 Z"
+        fill="#FFFFFF"/>
+  <path d="M91 164 L104 157 L117 164 L112 194 L96 194 Z"
+        fill="#1767C4"/>
+
+  <!-- Add badge -->
+  <circle cx="178" cy="169" r="49" fill="#EAF6FF" stroke="#247FE5" stroke-width="4"/>
+  <circle cx="178" cy="169" r="38" fill="#247FE5"/>
+
+  <!-- Plus -->
+  <path d="M178 147 L178 191 M156 169 L200 169"
+        stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Small connecting accent -->
+  <path d="M145 157 C151 151 158 147 166 144"
+        fill="none" stroke="#247FE5" stroke-width="5" stroke-linecap="round"/>
+</svg>

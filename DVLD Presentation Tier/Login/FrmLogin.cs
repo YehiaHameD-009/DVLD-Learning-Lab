@@ -93,11 +93,6 @@ namespace DVLD_SELF_Version.Login
             {
                 txtPassword.UseSystemPasswordChar = true;
             }
-        }
-
-        private void splitContainer1_Panel2_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
+        }  
     }
 }

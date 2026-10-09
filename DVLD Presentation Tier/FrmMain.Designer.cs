@@ -77,7 +77,6 @@
             this.msMainMenu.Size = new System.Drawing.Size(1437, 95);
             this.msMainMenu.TabIndex = 1;
             this.msMainMenu.Text = "msMainMenu";
-            this.msMainMenu.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.msMainMenu_ItemClicked);
             // 
             // applicationsToolStripMenuItem
             // 
@@ -344,6 +343,7 @@
             this.currentUserInfoToolStripMenuItem.Name = "currentUserInfoToolStripMenuItem";
             this.currentUserInfoToolStripMenuItem.Size = new System.Drawing.Size(270, 45);
             this.currentUserInfoToolStripMenuItem.Text = "Current User Info";
+            this.currentUserInfoToolStripMenuItem.Click += new System.EventHandler(this.currentUserInfoToolStripMenuItem_Click);
             // 
             // changePasswordToolStripMenuItem
             // 
@@ -354,11 +354,12 @@
             this.changePasswordToolStripMenuItem.Name = "changePasswordToolStripMenuItem";
             this.changePasswordToolStripMenuItem.Size = new System.Drawing.Size(270, 45);
             this.changePasswordToolStripMenuItem.Text = "Change Password";
+            this.changePasswordToolStripMenuItem.Click += new System.EventHandler(this.changePasswordToolStripMenuItem_Click);
             // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(262, 6);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(267, 6);
             // 
             // signOutToolStripMenuItem
             // 

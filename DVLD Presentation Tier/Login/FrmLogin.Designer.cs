@@ -78,7 +78,6 @@
             this.splitContainer1.Panel2.Controls.Add(this.UserNamelbl);
             this.splitContainer1.Panel2.Controls.Add(this.loginlbl);
             this.splitContainer1.Panel2.Controls.Add(this.Closebtn);
-            this.splitContainer1.Panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.splitContainer1_Panel2_Paint);
             this.splitContainer1.Size = new System.Drawing.Size(803, 543);
             this.splitContainer1.SplitterDistance = 394;
             this.splitContainer1.SplitterWidth = 5;
