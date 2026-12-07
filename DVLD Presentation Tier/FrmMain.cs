@@ -1,4 +1,5 @@
 ﻿using DVLD_Business_Tier;
+using DVLD_SELF_Version.Applications.ApplicationTypes;
 using DVLD_SELF_Version.Login;
 using DVLD_SELF_Version.People;
 using DVLD_SELF_Version.User;
@@ -125,5 +126,12 @@ namespace DVLD_SELF_Version
             FrmChangePassword Frm1 = new FrmChangePassword(clsGlobal.CurrentUser.UserID);
             Frm1.ShowDialog();
         }
+
+        private void manageApplicationTypesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmListApplicationTypes frm = new FrmListApplicationTypes();
+            frm.ShowDialog();
+        }
+
     }
 }

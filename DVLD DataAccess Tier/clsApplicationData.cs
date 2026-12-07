@@ -19,7 +19,7 @@ namespace DVLD_DataAccess_Tier
             int ApplicationID = -1;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
             string query = @"INSERT INTO Applications(ApplicantPersonID,ApplicationDate,ApplicationTypeID,
-                                                      ApplicationStatus,LastStatusDate,PaidFees,CreatedUserID)
+                                                      ApplicationStatus,LastStatusDate,PaidFees,CreatedByUserID)
                              VALUES (@ApplicantPersonID,@ApplicationDate,@ApplicationTypeID,@ApplicationStatus,
                                      @LastStatusDate,@PaidFees,@CreatedByUserID);
                              SELECT SCOPE_IDENTITY();";
@@ -30,7 +30,7 @@ namespace DVLD_DataAccess_Tier
             command.Parameters.AddWithValue("@ApplicationStatus", ApplicationStatus);
             command.Parameters.AddWithValue("@LastStatusDate", LastStatusDate);
             command.Parameters.AddWithValue("@PaidFees", PaidFees);
-            command.Parameters.AddWithValue("@CreatedUserID", CreatedByUserID);
+            command.Parameters.AddWithValue("@CreatedByUserID", CreatedByUserID);
 
             try
             {
@@ -45,7 +45,9 @@ namespace DVLD_DataAccess_Tier
             }
             catch (Exception ex)
             {
-               // Console.WriteLine("Error: " + ex.Message);
+                
+                
+                // Console.WriteLine("Error: " + ex.Message);
             }
             finally
             {
@@ -140,13 +142,18 @@ namespace DVLD_DataAccess_Tier
                     ApplicationTypeID = (int)reader["ApplicationTypeID"];
                     ApplicationStatus = (byte)reader["ApplicationStatus"];
                     LastStatusDate = (DateTime)reader["LastStatusDate"];
-                    PaidFees = (float)reader["PaidFees"];
+                    PaidFees = Convert.ToSingle(reader["PaidFees"]);
                     CreatedByUserID = (int)reader["CreatedByUserID"];
+                }
+                else
+                {
+                    isFound = false;
                 }
                 reader.Close();
             }
             catch (Exception ex)
             {
+                
                 isFound = false;
             }
             finally
@@ -287,10 +294,55 @@ namespace DVLD_DataAccess_Tier
             return ActiveApplicationsID;
         }
 
+        public static int GetActiveApplicationIDForLicenseClass(int PersonID, int ApplicationTypeID, int LicenseClassID)
+        {
+            int ActiveApplicationID = -1;
+
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
+
+            string query = @"SELECT ActiveApplicationID=Applications.ApplicationID  
+                             FROM Applications INNER JOIN
+                                  LocalDrivingLicenseApplications ON Applications.ApplicationID = LocalDrivingLicenseApplications.ApplicationID
+                             WHERE ApplicantPersonID = @ApplicantPersonID 
+                             AND ApplicationTypeID=@ApplicationTypeID 
+						     AND LocalDrivingLicenseApplications.LicenseClassID = @LicenseClassID
+                             AND ApplicationStatus=1";
+
+            SqlCommand command = new SqlCommand(query, connection);
+
+            command.Parameters.AddWithValue("@ApplicantPersonID", PersonID);
+            command.Parameters.AddWithValue("@ApplicationTypeID", ApplicationTypeID);
+            command.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
+            try
+            {
+                connection.Open();
+                object result = command.ExecuteScalar();
+
+
+                if (result != null && int.TryParse(result.ToString(), out int AppID))
+                {
+                    ActiveApplicationID = AppID;
+                }
+            }
+            catch (Exception ex)
+            {
+                //Console.WriteLine("Error: " + ex.Message);
+                return ActiveApplicationID;
+            }
+            finally
+            {
+                connection.Close();
+            }
+
+            return ActiveApplicationID;
+        }
+
         public static bool DoesPersonHaveActiveApplication(int PersonID, int ApplicationTypeID)
         {
             return (GetActiveApplicationID(PersonID, ApplicationTypeID) != -1);
         }
+
+   
 
     }
 }

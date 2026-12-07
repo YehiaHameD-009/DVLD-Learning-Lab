@@ -43,7 +43,7 @@ namespace DVLD_Business_Tier
             string ApplicationTitle = "";
             float ApplicationTypeFees = 0;
 
-            bool isFound = clsApplicationTypesData.GetApplicationTypeInfoByID(ApplicationTypeID,ref ApplicationTitle,
+            bool isFound = clsApplicationTypesData.GetApplicationTypeInfoByID((int)ApplicationTypeID,ref ApplicationTitle,
                                                                               ref ApplicationTypeFees);
             if (isFound)
             {

@@ -19,7 +19,7 @@ namespace DVLD_Business_Tier
         // compostion         
         public int ApplicantPersonID { get; set; }
         public clsPerson PersonInfo { get; set; }
-        public string ApplicationFullName
+        public string ApplicantFullName
         {
             get
             {
@@ -98,47 +98,6 @@ namespace DVLD_Business_Tier
             Mode = EnMode.Update;
         }
 
-
-        private bool _AddNewApplication()
-        {
-            this.ApplicationID = clsApplicationData.AddNewApplication(this.ApplicantPersonID, this.ApplicationDate, 
-                                                                      this.ApplicationTypeID,(byte) this.ApplicationStatus,
-                                                                      this.LastStatusDate, this.PaidFees, this.CreatedByUserID);
-            return (this.ApplicationID != -1);
-        }
-
-        private bool _UpdateApplication()
-        {
-            return clsApplicationData.UpdateApplication(this.ApplicationID, this.ApplicantPersonID, this.ApplicationDate,
-                                                        this.ApplicationTypeID, (byte)this.ApplicationStatus,
-                                                        this.LastStatusDate, this.PaidFees, this.CreatedByUserID);
-        }
-
-        public bool Save()
-        {
-            switch (Mode)
-            {
-                case EnMode.AddNew:
-                    if (_AddNewApplication())
-                    {
-
-                        Mode = EnMode.Update;
-                        return true;
-                    }
-                    else
-                    {
-                        return false;
-                    }
-
-                case EnMode.Update:
-
-                    return _UpdateApplication();
-
-            }
-
-            return false;
-        }
-
         public static clsApplication FindBaseApplication(int ApplicationID)
         {
             int ApplicantPersonID = -1;
@@ -165,14 +124,10 @@ namespace DVLD_Business_Tier
             }
         }
 
-        public bool DeleteApplication()
-        {
-            return clsApplicationData.DeleteApplication(ApplicationID);
-        }
-
         public bool SetCompleted()
         {
             return clsApplicationData.UpdateStatus(ApplicationID, 3);
+
             //return clsApplicationData.UpdateStatus(this.ApplicationID, (byte)EnApplicationStatus.Completed);
 
             // onther Logic 
@@ -199,6 +154,55 @@ namespace DVLD_Business_Tier
             //return clsApplicationData.UpdateStatus(ApplicationID, (byte)EnApplicationStatus.Cancelled);
         }
 
+
+        private bool _AddNewApplication()
+        {
+            this.ApplicationID = clsApplicationData.AddNewApplication(this.ApplicantPersonID, this.ApplicationDate, 
+                                                                      this.ApplicationTypeID,(byte) this.ApplicationStatus,
+                                                                      this.LastStatusDate, this.PaidFees, this.CreatedByUserID);
+            return (this.ApplicationID != -1);
+        }
+
+        private bool _UpdateApplication()
+        {
+            return clsApplicationData.UpdateApplication(this.ApplicationID, this.ApplicantPersonID, this.ApplicationDate,
+                                                        this.ApplicationTypeID, (byte)this.ApplicationStatus,
+                                                        this.LastStatusDate, this.PaidFees, this.CreatedByUserID);
+        }
+
+        public bool  Save()
+        {
+            switch (Mode)
+            {
+                case EnMode.AddNew:
+                    if (_AddNewApplication())
+                    {
+
+                        Mode = EnMode.Update;
+                        return true;
+                    }
+                    else
+                    {
+                        return false;
+                    }
+
+                case EnMode.Update:
+
+                    return _UpdateApplication();
+
+            }
+
+            return false;
+        }
+
+      
+        public bool DeleteApplication()
+        {
+            return clsApplicationData.DeleteApplication(ApplicationID);
+        }
+
+      
+
         public bool IsApplicationExist()
         {
             return clsApplicationData.IsApplicationExist(ApplicationID);
@@ -208,6 +212,12 @@ namespace DVLD_Business_Tier
         {
             return clsApplicationData.GetActiveApplicationID(ApplicantPersonID,(byte)ApplicationTypeID);
         }
+
+        public static int GetActiveApplicationIDForLicenseClass(int PersonID, clsApplication.EnApplicationType ApplicationTypeID, int LicenseClassID)
+        {
+            return clsApplicationData.GetActiveApplicationIDForLicenseClass(PersonID, (int)ApplicationTypeID, LicenseClassID);
+        }
+
 
         public static bool DoesPersonHaveActiveApplication (int PersonID , int ApplicationTypeID)
         {

@@ -28,7 +28,7 @@ namespace DVLD_DataAccess_Tier
                 {
                     isFound = true;
                     ApplicationTypeTitle = (string)reader["ApplicationTypeTitle"];
-                    ApplicationTypeFees = Convert.ToSingle(reader["ApplicationTypeFees"]);
+                    ApplicationTypeFees = Convert.ToSingle(reader["ApplicationFees"]);
                 }
                 else
                 {
@@ -39,6 +39,7 @@ namespace DVLD_DataAccess_Tier
             }
             catch (Exception ex)
             {
+                
                 //Console.WriteLine("Error" + ex.Message);
                 isFound = false;
             }
@@ -54,13 +55,13 @@ namespace DVLD_DataAccess_Tier
         {
             int ApplicationTypeID = -1;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
-            string query = @"INSERT INTO ApplicationTypes (ApplicationTypeTitle, ApplicationTypeFees)
-                             VALUES (@ApplicationTypeTitle,@ApplicationTypeFees)
+            string query = @"INSERT INTO ApplicationTypes (ApplicationTypeTitle, ApplicationFees)
+                             VALUES (@ApplicationTypeTitle,@ApplicationFees)
                              SELECT SCOPE_IDENTITY()";
 
             SqlCommand command = new SqlCommand(query,connection);
             command.Parameters.AddWithValue("@ApplicationTypeTitle", ApplicationTypeTitle);
-            command.Parameters.AddWithValue("@ApplicationTypeFees", ApplicationTypeFees);
+            command.Parameters.AddWithValue("@ApplicationFees", ApplicationTypeFees);
 
             try
             {
@@ -74,6 +75,7 @@ namespace DVLD_DataAccess_Tier
             }
             catch (Exception ex)
             {
+                
                 //Console.WriteLine("Error" + ex.Message);
             }
             finally
@@ -89,14 +91,14 @@ namespace DVLD_DataAccess_Tier
             int rowsAffected = 0;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
             string query = @"UPDATE ApplicationTypes SET ApplicationTypeTitle = @ApplicationTypeTitle,
-                             ApplicationTypeFees = @ApplicationTypeFees
+                             ApplicationFees = @ApplicationFees
                              WHERE ApplicationTypeID = @ApplicationTypeID";
 
             SqlCommand command = new SqlCommand(query,connection);
 
             command.Parameters.AddWithValue("@ApplicationTypeID", ApplicationTypeID);
             command.Parameters.AddWithValue("@ApplicationTypeTitle", ApplicationTypeTitle);
-            command.Parameters.AddWithValue("@ApplicationTypeFees", ApplicationFees);
+            command.Parameters.AddWithValue("@ApplicationFees", ApplicationFees);
 
             try
             {
@@ -106,6 +108,7 @@ namespace DVLD_DataAccess_Tier
             }
             catch (Exception ex)
             {
+                
                 //Console.WriteLine("Error" + ex.Message);
                 return false;
             }
