@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Written Driving License Test</title>
+<path d="M49 25H164L207 68V220Q207 232 195 232H49Q37 232 37 220V37Q37 25 49 25Z" fill="#FFFFFF" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
+<path d="M164 25V56Q164 68 176 68H207" fill="#DCEEFF" stroke="#247FE5" stroke-width="5"/>
+<rect x="57" y="48" width="83" height="12" rx="6" fill="#247FE5"/>
+<rect x="57" y="84" width="25" height="25" rx="5" fill="#EAF3FC" stroke="#247FE5" stroke-width="4"/>
+<path d="M62 96L69 103L81 88" fill="none" stroke="#27A66B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94 91H177M94 104H160" fill="none" stroke="#8AA9C5" stroke-width="6" stroke-linecap="round"/>
+<rect x="57" y="126" width="25" height="25" rx="5" fill="#FFFFFF" stroke="#247FE5" stroke-width="4"/>
+<path d="M94 133H177M94 146H157" fill="none" stroke="#8AA9C5" stroke-width="6" stroke-linecap="round"/>
+<rect x="57" y="168" width="25" height="25" rx="5" fill="#FFFFFF" stroke="#247FE5" stroke-width="4"/>
+<path d="M94 175H164M94 188H147" fill="none" stroke="#8AA9C5" stroke-width="6" stroke-linecap="round"/>
+<path d="M177 149L201 173L143 231L119 235L123 211Z" fill="#F2A23A" stroke="#123B66" stroke-width="5" stroke-linejoin="round"/>
+<path d="M119 235L143 231L123 211Z" fill="#F4D4A5" stroke="#123B66" stroke-width="4"/>
+<path d="M177 149L190 136Q196 130 202 136L214 148Q220 154 214 160L201 173Z" fill="#247FE5" stroke="#123B66" stroke-width="5"/>
+</svg>

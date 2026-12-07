@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Active Driving License</title>
+  <desc>A green traffic signal and open road symbolizing an active driving license.</desc>
+
+  <!-- Road -->
+  <path d="M28 222 L77 145 Q86 132 101 132 H155 Q170 132 179 145 L228 222"
+        fill="none" stroke="#315B82" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 222 L77 145 Q86 132 101 132 H155 Q170 132 179 145 L228 222"
+        fill="none" stroke="#DCEEFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 211 V194 M128 169 V155"
+        fill="none" stroke="#247FE5" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Traffic signal housing -->
+  <rect x="84" y="23" width="88" height="139" rx="23"
+        fill="#123B66" stroke="#315B82" stroke-width="5"/>
+  <circle cx="128" cy="57" r="18" fill="#EAF3FC"/>
+  <circle cx="128" cy="93" r="18" fill="#F2A23A"/>
+  <circle cx="128" cy="129" r="18" fill="#27A66B" stroke="#DDF5E8" stroke-width="4"/>
+
+  <!-- Green light rays -->
+  <path d="M59 129 H43 M197 129 H213 M72 82 L60 70 M184 82 L196 70"
+        fill="none" stroke="#27A66B" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Small active indicator -->
+  <circle cx="198" cy="48" r="25" fill="#27A66B" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M186 48 L195 57 L211 39"
+        fill="none" stroke="#FFFFFF" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

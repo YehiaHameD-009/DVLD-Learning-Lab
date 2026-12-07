@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Street Driving License Test</title>
+<path d="M24 194H232" stroke="#315B82" stroke-width="5" stroke-linecap="round"/>
+<path d="M52 194L75 137Q80 125 94 125H163Q177 125 183 139L205 194Z" fill="#DCEEFF" stroke="#123B66" stroke-width="6" stroke-linejoin="round"/>
+<path d="M83 143H173L188 177H69Z" fill="#247FE5" stroke="#123B66" stroke-width="5"/>
+<path d="M91 148H166L175 169H80Z" fill="#EAF7FF" stroke="#315B82" stroke-width="3"/>
+<path d="M58 185H198L207 207Q209 215 199 215H57Q47 215 50 205Z" fill="#247FE5" stroke="#123B66" stroke-width="6"/>
+<circle cx="79" cy="207" r="13" fill="#123B66" stroke="#FFFFFF" stroke-width="4"/><circle cx="178" cy="207" r="13" fill="#123B66" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M34 222L48 194H61L56 222ZM198 222L193 194H206L222 222Z" fill="#F2A23A" stroke="#C87920" stroke-width="3"/>
+<path d="M38 211H59M199 211H217" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M29 105C57 83 76 91 91 104S126 128 143 105S179 81 209 102" fill="none" stroke="#27A66B" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 12"/>
+<circle cx="29" cy="105" r="10" fill="#27A66B" stroke="#FFFFFF" stroke-width="4"/><circle cx="209" cy="102" r="10" fill="#27A66B" stroke="#FFFFFF" stroke-width="4"/>
+<circle cx="128" cy="57" r="31" fill="#FFFFFF" stroke="#247FE5" stroke-width="6"/><circle cx="128" cy="57" r="19" fill="none" stroke="#123B66" stroke-width="5"/>
+<circle cx="128" cy="57" r="5" fill="#247FE5"/><path d="M112 48L128 57L144 48M128 57V75" fill="none" stroke="#123B66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

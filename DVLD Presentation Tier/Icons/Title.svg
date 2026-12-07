@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Title</title>
+  <!-- Title ribbon -->
+  <path d="M38 62 Q38 52 48 52 H208 Q218 52 218 62 V91 Q218 101 208 101 H48 Q38 101 38 91 Z"
+        fill="#247FE5" stroke="#174F9B" stroke-width="4"/>
+  <path d="M54 67 H202" stroke="#78BEFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Typography symbol -->
+  <path d="M76 126 H180" stroke="#5C7893" stroke-width="8" stroke-linecap="round"/>
+  <path d="M128 126 V193" stroke="#247FE5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M99 193 H157" stroke="#247FE5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M106 145 L150 145" stroke="#8DA5BB" stroke-width="5" stroke-linecap="round"/>
+  <!-- Small title marker -->
+  <circle cx="128" cy="224" r="9" fill="#27A66B"/>
+</svg>

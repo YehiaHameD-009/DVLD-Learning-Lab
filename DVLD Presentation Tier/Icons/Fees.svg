@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Fees</title>
+  <!-- Fee receipt -->
+  <path d="M57 31 H174 L205 62 V217 L188 208 L171 217 L154 208 L137 217 L120 208 L103 217 L86 208 L69 217 L52 208 V36 Q52 31 57 31 Z"
+        fill="#EAF3FC" stroke="#52799D" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M174 31 V62 H205" fill="#C8DDF0" stroke="#52799D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Receipt lines -->
+  <path d="M76 88 H155" stroke="#91A8BC" stroke-width="7" stroke-linecap="round"/>
+  <path d="M76 108 H132" stroke="#B1C1CF" stroke-width="6" stroke-linecap="round"/>
+  <!-- Currency coin -->
+  <circle cx="153" cy="158" r="39" fill="#F6C44B" stroke="#B7801C" stroke-width="4"/>
+  <circle cx="153" cy="158" r="29" fill="#FFD96A" stroke="#FFF0AD" stroke-width="3"/>
+  <path d="M165 143 C161 136 143 136 141 147 C139 155 165 155 165 166 C165 179 145 181 139 170"
+        fill="none" stroke="#855B13" stroke-width="7" stroke-linecap="round"/>
+  <path d="M153 132 V184" stroke="#855B13" stroke-width="6" stroke-linecap="round"/>
+  <!-- Small payment check -->
+  <circle cx="78" cy="158" r="15" fill="#27A66B"/>
+  <path d="M70 158 L76 164 L87 151" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

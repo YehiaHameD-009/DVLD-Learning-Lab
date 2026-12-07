@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Notes</title>
+<rect x="48" y="30" width="139" height="174" rx="13" fill="#DCEEFF" stroke="#315B82" stroke-width="6"/>
+<path d="M65 30H174Q187 30 187 43V59H48V43Q48 30 65 30Z" fill="#247FE5"/>
+<rect x="67" y="72" width="139" height="174" rx="13" fill="#FFFFFF" stroke="#123B66" stroke-width="6"/>
+<path d="M67 85Q67 72 80 72H193Q206 72 206 85V99H67Z" fill="#247FE5"/>
+<circle cx="86" cy="86" r="5" fill="#FFFFFF"/><path d="M102 86H185" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<rect x="84" y="117" width="22" height="22" rx="4" fill="#EAF3FC" stroke="#247FE5" stroke-width="3"/>
+<path d="M89 128L95 134L105 120" fill="none" stroke="#27A66B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 123H185M119 136H175M84 160H185M84 174H174M84 188H160" fill="none" stroke="#8AA9C5" stroke-width="5" stroke-linecap="round"/>
+<path d="M178 214L207 185L220 198L191 227L174 231Z" fill="#F2A23A" stroke="#123B66" stroke-width="4" stroke-linejoin="round"/>
+<path d="M174 231L178 214L191 227Z" fill="#F4D4A5" stroke="#123B66" stroke-width="3"/>
+</svg>

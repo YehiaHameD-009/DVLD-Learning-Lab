@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Show Person's License History</title>
+
+  <!-- History timeline panel -->
+  <rect x="25" y="28" width="151" height="199" rx="13" fill="#F4F8FC" stroke="#315B82" stroke-width="4"/>
+  <path d="M25 42 Q25 28 39 28 H162 Q176 28 176 42 V66 H25 Z" fill="#123B66"/>
+  <circle cx="42" cy="47" r="5" fill="#4FC3F7"/>
+  <rect x="54" y="43" width="89" height="7" rx="3.5" fill="#FFFFFF"/>
+  <rect x="54" y="54" width="60" height="4" rx="2" fill="#9FC5E8"/>
+
+  <!-- Timeline spine -->
+  <path d="M49 88 V198" fill="none" stroke="#8FB9DF" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- History event 1 -->
+  <circle cx="49" cy="96" r="9" fill="#27A66B" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="66" y="84" width="93" height="27" rx="5" fill="#FFFFFF" stroke="#B6C9DA" stroke-width="2"/>
+  <rect x="74" y="91" width="48" height="5" rx="2.5" fill="#247FE5"/>
+  <rect x="74" y="101" width="72" height="4" rx="2" fill="#A6B9CA"/>
+
+  <!-- History event 2 -->
+  <circle cx="49" cy="137" r="9" fill="#E9A33A" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="66" y="125" width="93" height="27" rx="5" fill="#FFFFFF" stroke="#B6C9DA" stroke-width="2"/>
+  <rect x="74" y="132" width="57" height="5" rx="2.5" fill="#247FE5"/>
+  <rect x="74" y="142" width="66" height="4" rx="2" fill="#A6B9CA"/>
+
+  <!-- History event 3 -->
+  <circle cx="49" cy="178" r="9" fill="#8A63D2" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="66" y="166" width="93" height="27" rx="5" fill="#FFFFFF" stroke="#B6C9DA" stroke-width="2"/>
+  <rect x="74" y="173" width="43" height="5" rx="2.5" fill="#247FE5"/>
+  <rect x="74" y="183" width="70" height="4" rx="2" fill="#A6B9CA"/>
+
+  <!-- Person/license card overlay -->
+  <path d="M135 105 H205 L229 129 V193 Q229 202 220 202 H135 Z"
+        fill="#FFFFFF" stroke="#52799D" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M205 105 V129 H229" fill="#D6E6F5" stroke="#52799D" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="147" y="139" width="31" height="36" rx="5" fill="#D8EBFC"/>
+  <circle cx="162.5" cy="149" r="6.5" fill="#247FE5"/>
+  <path d="M151 168 C152 157 173 157 174 168 Z" fill="#247FE5"/>
+  <rect x="184" y="141" width="32" height="5" rx="2.5" fill="#247FE5"/>
+  <rect x="184" y="152" width="28" height="4" rx="2" fill="#9CB1C3"/>
+  <rect x="184" y="162" width="28" height="4" rx="2" fill="#9CB1C3"/>
+  <rect x="147" y="182" width="69" height="5" rx="2.5" fill="#9CB1C3"/>
+
+  <!-- History / clock badge -->
+  <circle cx="195" cy="75" r="31" fill="#247FE5" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="195" cy="75" r="20" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M195 62 V76 L205 82" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

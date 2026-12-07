@@ -37,36 +37,85 @@ Now the Form only needs to request the icon it wants.
 
 ## The IconHelper
 
-The current implementation is:
+The current implementation is shown below. It resolves the Icons folder relative to the application output directory by moving up two directory levels; this assumes the project’s expected build-folder structure.
 
+```csharp
+using Svg;
 using System;
 using System.Drawing;
 using System.IO;
-using Svg;
+using System.Windows.Forms;
 
 public static class IconHelper
 {
     public static Image Load(string iconName, int size)
     {
+        DirectoryInfo baseDirectory =
+            new DirectoryInfo(AppDomain.CurrentDomain.BaseDirectory);
+
+        string projectFolder =
+            baseDirectory.Parent.Parent.FullName;
+
         string iconPath = Path.Combine(
-            AppDomain.CurrentDomain.BaseDirectory,
+            projectFolder,
             "Icons",
             iconName
         );
 
         SvgDocument svg = SvgDocument.Open(iconPath);
-
         svg.Color = new SvgColourServer(Color.Black);
 
-        return svg.Draw(size, size);
+        int scale = 4;
+        int highResolutionSize = size * scale;
+
+        Image highResolutionImage =
+            svg.Draw(highResolutionSize, highResolutionSize);
+
+        Bitmap finalImage = new Bitmap(size, size);
+
+        using (Graphics graphics = Graphics.FromImage(finalImage))
+        {
+            graphics.Clear(Color.Transparent);
+            graphics.CompositingQuality =
+                System.Drawing.Drawing2D.CompositingQuality.HighQuality;
+            graphics.InterpolationMode =
+                System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+            graphics.SmoothingMode =
+                System.Drawing.Drawing2D.SmoothingMode.HighQuality;
+            graphics.PixelOffsetMode =
+                System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+
+            graphics.DrawImage(
+                highResolutionImage,
+                new Rectangle(0, 0, size, size)
+            );
+        }
+
+        highResolutionImage.Dispose();
+        return finalImage;
+    }
+
+    public static void DisableImageScaling(ToolStrip toolStrip)
+    {
+        foreach (ToolStripItem item in toolStrip.Items)
+        {
+            item.ImageScaling = ToolStripItemImageScaling.None;
+
+            if (item is ToolStripDropDownItem dropDownItem)
+            {
+                DisableImageScaling(dropDownItem.DropDown);
+            }
+        }
     }
 }
+```
 
 The Helper hides the technical details of loading and rendering the SVG.
 
 The Form only provides:
 
 - The icon name.
+- The requested final size.
 - The required size.
 
 
@@ -97,19 +146,70 @@ IconHelper.Load("x-mark.svg", 20);
 
 the Helper performs the following steps:
 
-Icon Name + Size
+Icon Name + Requested Size
        ↓
-Find the SVG file
+Resolve the Icons folder and SVG path
        ↓
-Load the SVG
+Load the SVG and set its rendering color
        ↓
-Set its color
+Render at 4× the requested dimensions
        ↓
-Render it at the requested size
+Create a transparent Bitmap at the final dimensions
        ↓
-Return Image
+Downsample with high-quality Graphics settings
+       ↓
+Dispose the intermediate high-resolution Image
+       ↓
+Return the final Image
 
 The Form does not need to know how these steps are performed.
+
+
+---
+
+## Improving SVG Rendering Quality with Supersampling
+
+During development, the icons looked less sharp than desired at the small sizes used in the WinForms interface. Rendering an SVG directly at its final small dimensions did not produce the visual quality we wanted.
+
+The current implementation uses **supersampling**: it first renders the SVG at a larger size, then scales that image down to the requested final size. The scale factor is currently `4`.
+
+For example, requesting a 20 × 20 icon produces an intermediate 80 × 80 image, which is then downsampled to a final 20 × 20 bitmap.
+
+```csharp
+int scale = 4;
+int highResolutionSize = size * scale;
+
+Image highResolutionImage =
+    svg.Draw(highResolutionSize, highResolutionSize);
+
+Bitmap finalImage = new Bitmap(size, size);
+```
+
+The final bitmap is created with a transparent background. During downsampling, the `Graphics` object uses high-quality compositing, bicubic interpolation, smoothing, and pixel-offset settings. These settings help produce a cleaner result when reducing the larger intermediate image.
+
+```csharp
+graphics.Clear(Color.Transparent);
+graphics.CompositingQuality = CompositingQuality.HighQuality;
+graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
+graphics.SmoothingMode = SmoothingMode.HighQuality;
+graphics.PixelOffsetMode = PixelOffsetMode.HighQuality;
+
+graphics.DrawImage(
+    highResolutionImage,
+    new Rectangle(0, 0, size, size)
+);
+```
+
+After the final bitmap is created, the intermediate high-resolution image is disposed to release its resources. The returned image is the final-size bitmap.
+
+### Why this helps
+
+- The SVG is rendered at a larger intermediate resolution before being reduced.
+- High-quality interpolation is used during downsampling.
+- The final image retains a transparent background.
+- The caller still requests the icon using the same simple API: `IconHelper.Load(iconName, size)`.
+
+Supersampling improves the raster image produced for the UI, but it does not change the original SVG file. The factor `4` is the value used by the current implementation, not a universal rule for every application.
 
 
 ---
@@ -135,29 +235,19 @@ The original SVG files remain unchanged.
 
 ## Colored Icons
 
-The IconHelper can handle both single-color icons and icons that already contain their own colors.
+The current `IconHelper.Load()` method has this signature:
 
-The color is optional:
+```csharp
+public static Image Load(string iconName, int size)
+```
 
-public static Image Load(string iconName, int size, Color? color = null)
+It does not currently accept an optional `Color` parameter. The implementation explicitly sets the SVG rendering color to black:
 
-If a color is provided, the Helper applies it:
+```csharp
+svg.Color = new SvgColourServer(Color.Black);
+```
 
-Closebtn.Image = IconHelper.Load("x-mark.svg", 20, Color.Black);
-
-If no color is provided, the Helper keeps the colors defined inside the SVG:
-
-ColoredIcon.Image = IconHelper.Load("my-colored-icon.svg", 25);
-
-So the same Helper can be used for both cases:
-
-Icon                  Usage
---------------------------------------------------------------
-Single-color icon     IconHelper.Load("x-mark.svg", 20, Color.Black)
-Pre-colored icon      IconHelper.Load("my-colored-icon.svg", 25)
-
-This gives the caller control over the icon when needed, without forcing a color on every SVG.
-
+Therefore, the current implementation is intended for the single-color icon use shown in this project. Although an SVG file may contain its own color definitions, this helper’s explicit `svg.Color` assignment should not be documented as a general guarantee that all original colors will be preserved. If colored SVG support is needed later, it should be designed and tested as a separate change rather than assumed to exist today.
 
 ---
 
@@ -340,6 +430,40 @@ A UserControl should be safe for the WinForms Designer to create without dependi
 
 ---
 
+## Controlling Image Scaling in ToolStrip Menus
+
+Improving the rendered bitmap and controlling how WinForms displays that bitmap are two different responsibilities. `IconHelper.Load()` prepares an image at the requested dimensions. A `ToolStrip` item can still scale that image according to its own `ImageScaling` setting.
+
+During the recent UI work, the icons appeared at an undesired size because ToolStrip image scaling was being applied. The helper now includes a separate method to disable that behavior for a `ToolStrip` and its nested drop-down menus:
+
+```csharp
+public static void DisableImageScaling(ToolStrip toolStrip)
+{
+    foreach (ToolStripItem item in toolStrip.Items)
+    {
+        item.ImageScaling = ToolStripItemImageScaling.None;
+
+        if (item is ToolStripDropDownItem dropDownItem)
+        {
+            DisableImageScaling(dropDownItem.DropDown);
+        }
+    }
+}
+```
+
+The method sets each item’s `ImageScaling` to `None`. When an item contains a nested drop-down, it calls itself on that drop-down, so the same setting is applied recursively throughout the menu hierarchy.
+
+Use this method for the relevant ToolStrip menu during UI initialization. It is not part of SVG rendering itself: it controls how ToolStrip items display images that have already been loaded.
+
+**Responsibility split:**
+
+- `Load(iconName, size)`: loads the SVG and returns a final-size raster image with the current rendering-quality process.
+- `DisableImageScaling(toolStrip)`: prevents ToolStrip items and nested drop-down items from resizing their assigned images automatically.
+- The Form or UserControl: decides where the images are assigned and when these helper methods are called.
+
+
+---
+
 ## Why We Kept IconHelper
 
 The Designer issue does not mean that the IconHelper design is wrong.
@@ -363,7 +487,8 @@ The Helper still provides:
 
 - Reusable SVG loading logic.
 - Centralized path handling.
-- Centralized SVG rendering.
+- Centralized SVG rendering, including the current supersampling/downsampling process.
+- A reusable method to disable automatic image scaling in ToolStrip menus and nested drop-downs.
 - Less repeated code inside Forms.
 - A consistent way to request icons.
 
@@ -468,6 +593,10 @@ The main lessons are:
 - Use the Call Stack to trace the actual failing operation.
 - Be careful when runtime-dependent code is executed by the WinForms Designer.
 - Keep Composite UserControls safe for design-time creation.
+- Render SVGs at a larger intermediate resolution and downsample when improved small-icon clarity is needed.
+- Distinguish image-rendering quality from WinForms ToolStrip image-scaling behavior.
+- Dispose of the intermediate high-resolution image after producing the final bitmap.
+- Apply ToolStrip image-scaling settings recursively when menus contain nested drop-downs.
 
 The IconHelper is a small part of the application, but it demonstrates several important engineering ideas:
 
@@ -476,3 +605,5 @@ When the same supporting work is needed in multiple places, consider putting tha
 And an additional lesson discovered during implementation:
 
 When reusable UI components depend on external resources, consider not loading those resources during Design-Time.
+
+The icon-rendering update also reinforced that visual quality depends on both how an image is rendered and how the UI control subsequently displays it. Keep those responsibilities separate and document each at the layer where it belongs.

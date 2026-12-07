@@ -32,7 +32,7 @@ namespace DVLD_SELF_Version
                 newDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("New_Driving_License.svg", 45);
                 replacementToolStripMenuItem.Image = IconHelper.Load("Replacement_Lost_or_Damaged_License.svg", 45);
                 renewDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Renew_Driving_License.svg", 45);
-                releaseDetainedToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License.svg", 45);
+                releaseDetainedToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License_Alt.svg", 45);
                 retakeTestsToolStripMenuItem.Image = IconHelper.Load("Retake_Test.svg", 45);
                 localDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Local_Driving_License.svg", 45);
                 internationalLicenseToolStripMenuItem.Image = IconHelper.Load("International_License.svg", 45);
@@ -64,7 +64,7 @@ namespace DVLD_SELF_Version
                 newDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("New_Driving_License.svg", 45);
                 replacementToolStripMenuItem.Image = IconHelper.Load("Replacement_Lost_or_Damaged_License.svg", 45);
                 renewDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Renew_Driving_License.svg", 45);
-                releaseDetainedToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License.svg", 45);
+                releaseDetainedToolStripMenuItem.Image = IconHelper.Load("Release_Detained_License_Alt.svg", 45);
                 retakeTestsToolStripMenuItem.Image = IconHelper.Load("Retake_Test.svg", 45);
                 localDrivingLicenseToolStripMenuItem.Image = IconHelper.Load("Local_Driving_License.svg", 45);
                 internationalLicenseToolStripMenuItem.Image = IconHelper.Load("International_License.svg", 45);

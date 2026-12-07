@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>License Classes</title>
+  <desc>Driving license category cards with a central license badge.</desc>
+  <rect x="25" y="38" width="112" height="145" rx="12" fill="#EAF3FC" stroke="#315B82" stroke-width="5"/>
+  <rect x="37" y="50" width="88" height="12" rx="6" fill="#247FE5"/>
+  <circle cx="81" cy="103" r="23" fill="#FFFFFF" stroke="#247FE5" stroke-width="5"/>
+  <path d="M65 103 H97 M81 87 V119" fill="none" stroke="#315B82" stroke-width="5" stroke-linecap="round"/>
+  <path d="M49 144 H113 M49 159 H101" fill="none" stroke="#8AA9C5" stroke-width="6" stroke-linecap="round"/>
+  <rect x="119" y="25" width="112" height="145" rx="12" fill="#F2F7FC" stroke="#315B82" stroke-width="5"/>
+  <rect x="131" y="37" width="88" height="12" rx="6" fill="#27A66B"/>
+  <circle cx="175" cy="90" r="23" fill="#FFFFFF" stroke="#27A66B" stroke-width="5"/>
+  <path d="M163 90 L171 98 L188 80" fill="none" stroke="#27A66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M143 132 H207 M143 147 H193" fill="none" stroke="#8AA9C5" stroke-width="6" stroke-linecap="round"/>
+  <rect x="49" y="91" width="151" height="139" rx="14" fill="#FFFFFF" stroke="#123B66" stroke-width="7"/>
+  <path d="M63 91 H186 Q200 91 200 105 V119 H49 V105 Q49 91 63 91 Z" fill="#247FE5"/>
+  <circle cx="76" cy="105" r="5" fill="#FFFFFF"/>
+  <path d="M91 105 H180" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <rect x="65" y="134" width="46" height="57" rx="7" fill="#EAF3FC" stroke="#315B82" stroke-width="3"/>
+  <circle cx="88" cy="151" r="10" fill="#247FE5"/>
+  <path d="M72 183 Q74 165 88 165 Q102 165 104 183" fill="#8CBCEB"/>
+  <path d="M123 143 H183 M123 157 H173 M123 177 H183 M123 191 H165" fill="none" stroke="#8AA9C5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="191" cy="194" r="39" fill="#247FE5" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="191" cy="194" r="29" fill="none" stroke="#DCEEFF" stroke-width="3"/>
+  <path d="M176 205 V183 L191 174 L206 183 V205 Z" fill="#FFFFFF"/>
+  <path d="M183 205 V190 H199 V205 M182 182 H200" fill="none" stroke="#247FE5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="35" cy="211" r="7" fill="#27A66B"/>
+  <circle cx="51" cy="211" r="7" fill="#247FE5"/>
+  <circle cx="67" cy="211" r="7" fill="#F2A23A"/>
+</svg>

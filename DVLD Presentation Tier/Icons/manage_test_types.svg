@@ -1,63 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <defs>
-    <style>
-      .navy { stroke:#123B66; }
-      .line { fill:none; stroke:#123B66; stroke-width:7; stroke-linecap:round; stroke-linejoin:round; }
-    </style>
-  </defs>
-
-  <!-- Test-type document -->
-  <path d="M38 24h112l42 42v137c0 10-8 18-18 18H38c-10 0-18-8-18-18V42c0-10 8-18 18-18Z"
-        fill="#FFFFFF" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
-
-  <!-- Folded corner -->
-  <path d="M150 24v36c0 5 4 9 9 9h33" fill="#B9D6F2" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
-
-  <!-- Test type rows -->
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <!-- Driving test -->
-    <path d="M43 91h15l6-13h28l7 13h13l5 7v15H38V98l5-7Z"
-          fill="#2D7FF9"/>
-    <circle cx="54" cy="111" r="7" fill="#FFFFFF"/>
-    <circle cx="102" cy="111" r="7" fill="#FFFFFF"/>
-    <path d="M69 91h20" stroke="#FFFFFF" stroke-width="6"/>
-    <path d="M130 103h34" stroke="#7A92A9" stroke-width="8"/>
-
-    <!-- Vision test -->
-    <path d="M40 151c15-22 43-22 58 0-15 22-43 22-58 0Z"
-          fill="#FFFFFF" stroke="#20A36A" stroke-width="7"/>
-    <circle cx="69" cy="151" r="10" fill="#20A36A"/>
-    <path d="M130 151h34" stroke="#7A92A9" stroke-width="8"/>
-
-    <!-- Medical test -->
-    <path d="M50 192v10c0 13 8 21 19 21s19-8 19-21v-10"
-          fill="none" stroke="#6B3FD1" stroke-width="7"/>
-    <path d="M50 192v-9M88 192v-9" stroke="#6B3FD1" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="69" cy="226" r="7" fill="#6B3FD1"/>
-    <path d="M130 201h34" stroke="#7A92A9" stroke-width="8"/>
-  </g>
-
-  <!-- Management branches -->
-  <path d="M176 105h18v-25h18" class="line"/>
-  <path d="M176 151h38" class="line"/>
-  <path d="M176 197h18v25h18" class="line"/>
-
-  <!-- Category cards -->
-  <g stroke="#123B66" stroke-width="7">
-    <rect x="208" y="62" width="42" height="42" rx="10" fill="#2D7FF9"/>
-    <rect x="208" y="130" width="42" height="42" rx="10" fill="#35C879"/>
-    <rect x="208" y="198" width="42" height="42" rx="10" fill="#7445D8"/>
-  </g>
-  <g stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
-    <path d="M220 78h18M220 88h18"/>
-    <path d="M220 146h18M220 156h18"/>
-    <path d="M220 214h18M220 224h18"/>
-  </g>
-
-  <!-- Management gear -->
-  <g transform="translate(145 192)">
-    <path d="M0-31l9 4 7-7 9 9-7 7 4 9 11 1v13l-11 1-4 9 7 7-9 9-7-7-9 4-1 11h-13l-1-11-9-4-7 7-9-9 7-7-4-9-11-1v-13l11-1 4-9-7-7 9-9 7 7 9-4 1-11h13l1 11Z"
-          fill="#FDBA2D" stroke="#123B66" stroke-width="7" stroke-linejoin="round"/>
-    <circle cx="0" cy="0" r="13" fill="#FFFFFF" stroke="#123B66" stroke-width="7"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Manage Test Types</title>
+<rect x="38" y="30" width="150" height="192" rx="15" fill="#F4F8FC" stroke="#315B82" stroke-width="5"/>
+<path d="M83 30 V24 Q83 17 91 17 H135 Q143 17 143 24 V36 H83 Z" fill="#D6E6F5" stroke="#315B82" stroke-width="5" stroke-linejoin="round"/>
+<rect x="57" y="53" width="112" height="34" rx="7" fill="#247FE5"/>
+<path d="M70 70 H145" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<rect x="56" y="102" width="114" height="31" rx="6" fill="#FFFFFF" stroke="#B6C9DA" stroke-width="3"/>
+<circle cx="73" cy="117.5" r="7" fill="#247FE5"/>
+<path d="M69 117 L72 120 L78 113" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 115 H153 M88 122 H137" stroke="#8DA5BA" stroke-width="4" stroke-linecap="round"/>
+<rect x="56" y="142" width="114" height="31" rx="6" fill="#FFFFFF" stroke="#B6C9DA" stroke-width="3"/>
+<circle cx="73" cy="157.5" r="7" fill="#27A66B"/>
+<path d="M69 157 L72 160 L78 153" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 155 H153 M88 162 H137" stroke="#8DA5BA" stroke-width="4" stroke-linecap="round"/>
+<rect x="56" y="182" width="114" height="25" rx="6" fill="#FFFFFF" stroke="#B6C9DA" stroke-width="3"/>
+<circle cx="73" cy="194.5" r="6" fill="#E9A33A"/>
+<path d="M88 193 H153 M88 199 H132" stroke="#8DA5BA" stroke-width="4" stroke-linecap="round"/>
+<path d="M192 101 L199 106 L207 103 L212 95 L223 98 L224 108 L231 113 L241 112 L245 123 L237 130 L237 139 L245 146 L241 157 L231 156 L224 162 L223 172 L212 175 L207 166 L199 163 L192 168 L183 160 L187 151 L184 143 L175 139 L177 127 L187 125 L192 118 Z" fill="#D9E5EF" stroke="#315B82" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="210" cy="136" r="17" fill="#F7FAFD" stroke="#6F8BA5" stroke-width="4"/>
+<circle cx="210" cy="136" r="7" fill="#247FE5"/>
+<circle cx="195" cy="194" r="30" fill="#27A66B" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M180 194 L191 205 L211 182" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

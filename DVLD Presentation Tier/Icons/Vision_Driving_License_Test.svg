@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Vision Driving License Test</title>
+<rect x="35" y="24" width="151" height="204" rx="14" fill="#FFFFFF" stroke="#123B66" stroke-width="7"/>
+<path d="M49 24H172Q186 24 186 38V55H35V38Q35 24 49 24Z" fill="#247FE5"/>
+<circle cx="54" cy="40" r="5" fill="#FFFFFF"/><path d="M68 40H169" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<path d="M110 76V88M87 108H133M75 137H145M66 165H154" fill="none" stroke="#315B82" stroke-width="9" stroke-linecap="round"/>
+<path d="M183 177C163 177 151 177 151 177Q183 143 215 177Q183 211 151 177Z" fill="#FFFFFF" stroke="#247FE5" stroke-width="6"/>
+<circle cx="183" cy="177" r="13" fill="#247FE5"/><circle cx="183" cy="177" r="6" fill="#123B66"/>
+<circle cx="183" cy="177" r="48" fill="none" stroke="#247FE5" stroke-width="6"/>
+<path d="M70 199H132" stroke="#27A66B" stroke-width="7" stroke-linecap="round"/>
+</svg>

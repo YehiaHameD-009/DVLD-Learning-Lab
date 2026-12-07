@@ -23,3 +23,7 @@ _ReSharper*/
 
 # NuGet packages
 packages/
+
+# Unrelated installers and system metadata
+DVLD Presentation Tier/Icons/ChatGPT Installer*.exe
+DVLD Presentation Tier/Icons/Microsoft.Services.Store.winmd

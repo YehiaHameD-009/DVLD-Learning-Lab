@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Modern Driving License - Advanced Design</title>
+
+  <!-- Angled smart-card body -->
+  <path d="M39 42 H205 L229 66 V184 L205 208 H39 Q27 208 27 196 V54 Q27 42 39 42 Z"
+        fill="#F4F8FC" stroke="#315B82" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Top security band -->
+  <path d="M39 42 H205 L229 66 H27 V54 Q27 42 39 42 Z" fill="#123B66"/>
+  <path d="M42 50 H194" stroke="#4FC3F7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="211" cy="54" r="5" fill="#27A66B"/>
+
+  <!-- Digital chip -->
+  <rect x="43" y="69" width="29" height="28" rx="5" fill="#D9E9F7" stroke="#247FE5" stroke-width="2.5"/>
+  <path d="M52 69 V62 M63 69 V62 M52 97 V104 M63 97 V104 M43 78 H36 M43 88 H36 M72 78 H79 M72 88 H79"
+        fill="none" stroke="#247FE5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M52 78 H63 V88 H52 Z" fill="none" stroke="#247FE5" stroke-width="2"/>
+
+  <!-- Photo area with stylized portrait -->
+  <path d="M42 115 Q42 109 48 109 H100 Q106 109 106 115 V177 H42 Z"
+        fill="#D7E9FA" stroke="#8FB9DF" stroke-width="2.5"/>
+  <circle cx="74" cy="131" r="12" fill="#247FE5"/>
+  <path d="M53 166 C54 144 94 144 95 166 V170 H53 Z" fill="#247FE5"/>
+  <path d="M62 151 L74 161 L86 151" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- License data layout -->
+  <rect x="119" y="78" width="78" height="8" rx="4" fill="#247FE5"/>
+  <rect x="119" y="96" width="92" height="5" rx="2.5" fill="#9CB1C3"/>
+  <rect x="119" y="108" width="70" height="5" rx="2.5" fill="#9CB1C3"/>
+  <rect x="119" y="120" width="84" height="5" rx="2.5" fill="#9CB1C3"/>
+
+  <!-- License class chips -->
+  <rect x="119" y="139" width="28" height="20" rx="5" fill="#247FE5"/>
+  <rect x="152" y="139" width="28" height="20" rx="5" fill="#27A66B"/>
+  <rect x="185" y="139" width="26" height="20" rx="5" fill="#E9A33A"/>
+  <path d="M127 149 H139 M160 149 H172 M193 149 H203"
+        stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- QR-like security mark -->
+  <rect x="119" y="169" width="30" height="25" rx="3" fill="#EAF3FC" stroke="#8FB9DF" stroke-width="2"/>
+  <rect x="124" y="174" width="7" height="7" fill="#315B82"/>
+  <rect x="137" y="174" width="7" height="7" fill="#315B82"/>
+  <rect x="124" y="185" width="7" height="5" fill="#315B82"/>
+  <rect x="135" y="184" width="4" height="4" fill="#247FE5"/>
+  <rect x="142" y="186" width="3" height="4" fill="#315B82"/>
+
+  <!-- Road stripe detail -->
+  <path d="M157 183 H210" stroke="#B5C7D7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 193 H174 M181 193 H195 M202 193 H211"
+        stroke="#E9A33A" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Advanced steering wheel badge -->
+  <circle cx="194" cy="194" r="39" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="194" cy="194" r="32" fill="#27A66B" stroke="#16864F" stroke-width="3"/>
+  <circle cx="194" cy="194" r="11" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M183 191 L170 180 M205 191 L218 180 M194 205 V220"
+        fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

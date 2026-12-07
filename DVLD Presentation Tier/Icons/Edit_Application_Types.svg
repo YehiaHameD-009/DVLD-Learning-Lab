@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Edit Application Types</title>
+<rect x="30" y="35" width="133" height="166" rx="12" fill="#EAF3FC" stroke="#52799D" stroke-width="4"/>
+<rect x="45" y="51" width="103" height="29" rx="5" fill="#247FE5"/>
+<rect x="54" y="61" width="49" height="7" rx="3.5" fill="#FFFFFF"/>
+<rect x="45" y="93" width="103" height="24" rx="5" fill="#FFFFFF" stroke="#B4C8DB" stroke-width="2"/>
+<circle cx="59" cy="105" r="5" fill="#27A66B"/><rect x="70" y="101" width="65" height="6" rx="3" fill="#8AA2B8"/>
+<rect x="45" y="125" width="103" height="24" rx="5" fill="#FFFFFF" stroke="#B4C8DB" stroke-width="2"/>
+<circle cx="59" cy="137" r="5" fill="#E5A23B"/><rect x="70" y="133" width="65" height="6" rx="3" fill="#8AA2B8"/>
+<rect x="45" y="157" width="103" height="24" rx="5" fill="#FFFFFF" stroke="#B4C8DB" stroke-width="2"/>
+<circle cx="59" cy="169" r="5" fill="#8A63D2"/><rect x="70" y="165" width="65" height="6" rx="3" fill="#8AA2B8"/>
+<g transform="rotate(42 170 147)">
+<rect x="154" y="80" width="31" height="105" rx="5" fill="#F4B52E" stroke="#B97816" stroke-width="3"/>
+<path d="M154 80 Q169 65 185 80 L185 91 L154 91 Z" fill="#FFD96A" stroke="#B97816" stroke-width="3"/>
+<rect x="154" y="167" width="31" height="13" fill="#DDE5EC" stroke="#7A8FA2" stroke-width="2"/>
+<path d="M154 185 L169.5 211 L185 185 Z" fill="#F1D0A5" stroke="#B97816" stroke-width="3" stroke-linejoin="round"/>
+<path d="M164 201 L169.5 211 L175 201 Z" fill="#46596B"/>
+<path d="M161 98 L161 158" stroke="#FFF1B8" stroke-width="4" stroke-linecap="round"/>
+</g>
+<circle cx="204" cy="52" r="19" fill="#247FE5" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M195 60 L198 51 L208 41 L215 48 L205 58 Z" fill="#FFFFFF"/>
+<path d="M198 51 L205 58" stroke="#247FE5" stroke-width="2"/>
+</svg>

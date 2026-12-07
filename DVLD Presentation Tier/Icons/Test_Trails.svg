@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Test Trails</title>
+  <desc>A driving test route with checkpoints, road markings, and a finish flag.</desc>
+
+  <!-- Route panel -->
+  <rect x="25" y="24" width="206" height="208" rx="18"
+        fill="#F2F7FC" stroke="#315B82" stroke-width="6"/>
+
+  <!-- Winding test route -->
+  <path d="M77 197
+           C77 174 105 174 105 151
+           L105 119
+           C105 97 132 97 153 97
+           L178 97
+           C198 97 198 75 198 59"
+        fill="none" stroke="#123B66" stroke-width="26"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Road center markings -->
+  <path d="M77 190 L77 181
+           M105 142 L105 128
+           M143 97 L154 97
+           M188 79 L193 68"
+        fill="none" stroke="#FFFFFF" stroke-width="4"
+        stroke-linecap="round"/>
+
+  <!-- Start marker -->
+  <circle cx="77" cy="197" r="15" fill="#27A66B" stroke="#FFFFFF" stroke-width="5"/>
+  <circle cx="77" cy="197" r="4" fill="#FFFFFF"/>
+
+  <!-- Checkpoint marker -->
+  <circle cx="105" cy="119" r="15" fill="#247FE5" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M98 119 L103 124 L113 113"
+        fill="none" stroke="#FFFFFF" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Finish flag -->
+  <path d="M198 61 V35" stroke="#315B82" stroke-width="6" stroke-linecap="round"/>
+  <path d="M201 37 H226 L218 48 L226 59 H201 Z"
+        fill="#27A66B" stroke="#123B66" stroke-width="3"
+        stroke-linejoin="round"/>
+
+  <!-- Small route/checklist detail -->
+  <rect x="42" y="42" width="42" height="25" rx="6"
+        fill="#FFFFFF" stroke="#8AA9C5" stroke-width="3"/>
+  <path d="M51 54 L57 60 L69 47"
+        fill="none" stroke="#247FE5" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

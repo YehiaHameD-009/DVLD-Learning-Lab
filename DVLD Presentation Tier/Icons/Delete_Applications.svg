@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Delete Applications</title>
+<path d="M28 58Q28 44 42 44H101L117 59H176Q188 59 188 72V190H28Z" fill="#247FE5" stroke="#174F9B" stroke-width="4" stroke-linejoin="round"/>
+<path d="M18 82Q18 68 32 68H88L104 82H198Q212 82 212 96V204Q212 216 200 216H30Q18 216 18 204Z" fill="#D7E9FA" stroke="#52799D" stroke-width="4" stroke-linejoin="round"/>
+<path d="M47 84H151L178 111V199H47Z" fill="#FFFFFF" stroke="#8FB9DF" stroke-width="3" stroke-linejoin="round"/>
+<path d="M151 84V111H178" fill="#B9D8F4" stroke="#8FB9DF" stroke-width="3" stroke-linejoin="round"/>
+<rect x="58" y="119" width="42" height="47" rx="6" fill="#D8EBFC"/>
+<circle cx="79" cy="133" r="8" fill="#247FE5"/>
+<path d="M65 157C66 144 92 144 93 157Z" fill="#247FE5"/>
+<rect x="109" y="122" width="56" height="7" rx="3.5" fill="#247FE5"/>
+<rect x="109" y="138" width="47" height="6" rx="3" fill="#93ABC0"/>
+<rect x="109" y="152" width="37" height="6" rx="3" fill="#93ABC0"/>
+<rect x="59" y="177" width="106" height="6" rx="3" fill="#A8BDCF"/>
+<rect x="59" y="189" width="73" height="5" rx="2.5" fill="#C0CEDA"/>
+<circle cx="185" cy="183" r="48" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="5"/>
+<circle cx="185" cy="183" r="42" fill="#E52E3D" stroke="#B91D2A" stroke-width="4"/>
+<path d="M166 166H204" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<path d="M172 169L175 201Q176 205 181 205H190Q195 205 196 201L199 169Z" fill="#FFFFFF"/>
+<path d="M178 177V196M185 177V196M192 177V196" stroke="#E52E3D" stroke-width="4" stroke-linecap="round"/>
+<path d="M178 160V154H192V160" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

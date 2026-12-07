@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Schedule Tests</title>
+
+  <!-- Calendar body -->
+  <rect x="32" y="43" width="151" height="174" rx="13"
+        fill="#F4F8FC" stroke="#315B82" stroke-width="5"/>
+  <path d="M32 57 Q32 43 46 43 H169 Q183 43 183 57 V82 H32 Z"
+        fill="#247FE5"/>
+  <path d="M67 31 V55 M148 31 V55"
+        fill="none" stroke="#315B82" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Calendar grid -->
+  <path d="M49 103 H166 M49 132 H166 M49 161 H139"
+        fill="none" stroke="#B5C7D7" stroke-width="3" stroke-linecap="round"/>
+  <rect x="49" y="91" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="80" y="91" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="111" y="91" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="142" y="91" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="49" y="120" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="80" y="120" width="24" height="22" rx="4" fill="#27A66B"/>
+  <rect x="111" y="120" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="142" y="120" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="49" y="149" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="80" y="149" width="24" height="22" rx="4" fill="#D7E9FA"/>
+  <rect x="111" y="149" width="24" height="22" rx="4" fill="#D7E9FA"/>
+
+  <!-- Test sheet overlapping calendar -->
+  <path d="M126 139 H198 L220 161 V218 H126 Z"
+        fill="#FFFFFF" stroke="#8FB9DF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M198 139 V161 H220"
+        fill="#B9D8F4" stroke="#8FB9DF" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="140" y="174" width="62" height="6" rx="3" fill="#247FE5"/>
+  <rect x="140" y="188" width="46" height="5" rx="2.5" fill="#93ABC0"/>
+  <rect x="140" y="201" width="36" height="5" rx="2.5" fill="#93ABC0"/>
+
+  <!-- Confirmed schedule badge -->
+  <circle cx="194" cy="91" r="29" fill="#27A66B" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M180 91 L190 101 L208 81"
+        fill="none" stroke="#FFFFFF" stroke-width="7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
