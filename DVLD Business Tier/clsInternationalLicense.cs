@@ -13,7 +13,7 @@ namespace DVLD_Business_Tier
     //must have an application
     public class clsInternationalLicense:clsApplication
     {
-        enum EnMode { AddNew = 0, Update = 1 }
+        enum EnMode { AddNew = 1, Update = 2 };
         EnMode Mode = EnMode.AddNew;
 
         public int InternationalLicenseID { get; set; }
@@ -27,7 +27,7 @@ namespace DVLD_Business_Tier
         public bool IsActive { get; set; }
 
 
-        clsInternationalLicense()
+        public clsInternationalLicense()
         {
             this.ApplicationTypeID = (int)clsApplication.EnApplicationType.NewInternationalLicense;
             this.InternationalLicenseID = -1;
@@ -40,7 +40,7 @@ namespace DVLD_Business_Tier
             Mode = EnMode.AddNew;
         }
 
-        clsInternationalLicense(int ApplicationID, int ApplicantPersonID, DateTime ApplicationDate,
+       public clsInternationalLicense(int ApplicationID, int ApplicantPersonID, DateTime ApplicationDate,
                                 EnApplicationStatus ApplicationStatus, DateTime LastStatusDate, float PaidFees,
                                 int CreatedByUserID, int InternationalLicenseID, int DriverID, int IssuedUsingLocalLicenseID,
                                 DateTime IssueDate, DateTime ExpirationDate, bool IsActive)
@@ -56,13 +56,15 @@ namespace DVLD_Business_Tier
 
             //filling InternationalLicense Data
             this.InternationalLicenseID = InternationalLicenseID;
-            this.DriverID = this.DriverID;
+            this.ApplicationID = ApplicationID;
+            this.DriverID = DriverID;
             this.DriverInfo = clsDriver.FindByDriverID(this.DriverID);            
             this.IssuedUsingLocalLicenseID = IssuedUsingLocalLicenseID;
             this.IssueDate = IssueDate;
             this.ExpirationDate = ExpirationDate;
             this.IsActive = IsActive;
             this.CreatedByUserID = CreatedByUserID;
+            
 
             Mode = EnMode.Update;
         }

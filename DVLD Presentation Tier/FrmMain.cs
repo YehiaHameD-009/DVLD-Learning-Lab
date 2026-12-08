@@ -1,5 +1,6 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Applications.ApplicationTypes;
+using DVLD_SELF_Version.Applications.InternationalLicense;
 using DVLD_SELF_Version.Applications.LocalDrivingLicense;
 using DVLD_SELF_Version.Applications.ReleaseDetainLicense;
 using DVLD_SELF_Version.Applications.RenewDriverLicense;
@@ -172,6 +173,18 @@ namespace DVLD_SELF_Version
         private void manageDetainedLicenseToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmListDetainedLicenses frm = new frmListDetainedLicenses();
+            frm.ShowDialog();
+        }
+
+        private void internationalLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmNewInterNationalLicense frm = new frmNewInterNationalLicense();
+            frm.ShowDialog();
+        }
+
+        private void internationalDrivingLicenseApplicationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListinternationalLicense frm = new frmListinternationalLicense();
             frm.ShowDialog();
         }
 
