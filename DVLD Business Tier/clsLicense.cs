@@ -28,6 +28,13 @@ namespace DVLD_Business_Tier
         public bool IsActive { get; set; }
         public clsDetainedLicense DetainedLicenseInfo { get; set; }
         public EnIssueReason IssueReason { get; set; }
+        public string IssueReasonText
+        {
+            get
+            {
+                return GetIssueReasonText(this.IssueReason);
+            }
+        }
         public int CreatedByUserID { get; set; }
         public bool IsDetained
         {
@@ -69,6 +76,7 @@ namespace DVLD_Business_Tier
 
             this.DriverInfo = clsDriver.FindByDriverID(this.DriverID);
             this.LicenseClassInfo = clsLicenseClass.Find(this.LicenseClass);
+            this.DetainedLicenseInfo = clsDetainedLicense.FindByLicenseID(this.LicenseID);
 
             Mode = EnMode.Update;
         }

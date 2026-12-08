@@ -1,5 +1,10 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Applications.ApplicationTypes;
+using DVLD_SELF_Version.Applications.LocalDrivingLicense;
+using DVLD_SELF_Version.Applications.ReleaseDetainLicense;
+using DVLD_SELF_Version.Applications.RenewDriverLicense;
+using DVLD_SELF_Version.Applications.ReplaceLostOrDamagedLicense;
+using DVLD_SELF_Version.Licenses.DetainLicense;
 using DVLD_SELF_Version.Login;
 using DVLD_SELF_Version.People;
 using DVLD_SELF_Version.User;
@@ -93,7 +98,8 @@ namespace DVLD_SELF_Version
 
         private void localDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Not impelemented yet","step",MessageBoxButtons.OK,MessageBoxIcon.Hand);
+           Form frm1 = new frmAddUpdateLocalDrivingLicesnseApplication();
+            frm1.ShowDialog();
         }
 
         private void usersToolStripMenuItem_Click(object sender, EventArgs e)
@@ -130,6 +136,42 @@ namespace DVLD_SELF_Version
         private void manageApplicationTypesToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FrmListApplicationTypes frm = new FrmListApplicationTypes();
+            frm.ShowDialog();
+        }
+
+        private void localDrivingLicenseApplicationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListLocalDrivingLicenseApplications frm = new frmListLocalDrivingLicenseApplications();
+            frm.ShowDialog();
+        }
+
+        private void renewDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmRenewLocalDriverLicense frm = new FrmRenewLocalDriverLicense();
+            frm.ShowDialog();
+        }
+
+        private void replacementToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmReplaceLostOrDamagedLicense frm = new frmReplaceLostOrDamagedLicense();
+            frm.ShowDialog();
+        }
+
+        private void detainLicenseToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            frmDetainLicense frm = new frmDetainLicense();
+            frm.ShowDialog();
+        }
+
+        private void releaseDetainedLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmReleaseDetainedLicense frm = new frmReleaseDetainedLicense();
+            frm.ShowDialog();
+        }
+
+        private void manageDetainedLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListDetainedLicenses frm = new frmListDetainedLicenses();
             frm.ShowDialog();
         }
 

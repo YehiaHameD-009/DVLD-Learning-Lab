@@ -8,7 +8,7 @@ namespace DVLD_Business_Tier
 {
     public class clsDriver
     {
-        public enum EnMode { AddNew=0,Update=1};
+        public enum EnMode { AddNew=1,Update=2};
         public EnMode Mode = EnMode.AddNew;
 
         public clsPerson PersonInfo;
