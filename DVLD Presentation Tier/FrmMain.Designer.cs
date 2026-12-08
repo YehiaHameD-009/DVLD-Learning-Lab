@@ -187,6 +187,7 @@
             this.retakeTestsToolStripMenuItem.Name = "retakeTestsToolStripMenuItem";
             this.retakeTestsToolStripMenuItem.Size = new System.Drawing.Size(308, 45);
             this.retakeTestsToolStripMenuItem.Text = "Retake Test";
+            this.retakeTestsToolStripMenuItem.Click += new System.EventHandler(this.retakeTestsToolStripMenuItem_Click);
             // 
             // manageApplicationsToolStripMenuItem
             // 
@@ -291,6 +292,7 @@
             this.manageTestTypesToolStripMenuItem.Name = "manageTestTypesToolStripMenuItem";
             this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(367, 70);
             this.manageTestTypesToolStripMenuItem.Text = "Manage Test Types";
+            this.manageTestTypesToolStripMenuItem.Click += new System.EventHandler(this.manageTestTypesToolStripMenuItem_Click);
             // 
             // peopleToolStripMenuItem
             // 

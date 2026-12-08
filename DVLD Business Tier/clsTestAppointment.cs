@@ -28,15 +28,18 @@ namespace DVLD_Business_Tier
         public int RetakeTestApplicationID {  get; set; }
         public clsApplication RetakeTestApplicationInfo { get; set; }
 
+        public int TestID
+        {
+            get { return _GetTestID(); }
+        }
+
         public clsTestAppointment ()
         {
             this.TestAppointmentID = -1;
-            this.TestTypeID = clsTestTypes.enTestType.VisionTest;
-            this.LocalDrivingLicenseApplicationID = -1;
+            this.TestTypeID = clsTestTypes.enTestType.VisionTest;            
             this.AppointmentDate = DateTime.Now;
             this.PaidFees = 0;
-            this.CreatedByUserID = -1;
-            this.IsLocked = false;
+            this.CreatedByUserID = -1;           
             this.RetakeTestApplicationID = -1;//null
 
             Mode = enMode.AddNew;
@@ -180,6 +183,12 @@ namespace DVLD_Business_Tier
         {
             return clsTestAppointmentData.GetApplicationTestAppointmentsPerTestType((int)TestTypeID,
                                                                                     this.LocalDrivingLicenseApplicationID);
+        }
+
+        public static DataTable GetApplicationTestAppointmentsPerTestType(int LocalDrivingLicenseApplicationID, clsTestTypes.enTestType TestTypeID)
+        {
+            return clsTestAppointmentData.GetApplicationTestAppointmentsPerTestType((int)TestTypeID, LocalDrivingLicenseApplicationID);
+
         }
 
         private int _GetTestID()

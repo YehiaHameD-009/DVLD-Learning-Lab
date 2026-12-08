@@ -5,6 +5,7 @@ using DVLD_SELF_Version.Applications.LocalDrivingLicense;
 using DVLD_SELF_Version.Applications.ReleaseDetainLicense;
 using DVLD_SELF_Version.Applications.RenewDriverLicense;
 using DVLD_SELF_Version.Applications.ReplaceLostOrDamagedLicense;
+using DVLD_SELF_Version.Applications.TestTypes;
 using DVLD_SELF_Version.Licenses.DetainLicense;
 using DVLD_SELF_Version.Login;
 using DVLD_SELF_Version.People;
@@ -186,6 +187,18 @@ namespace DVLD_SELF_Version
         {
             frmListinternationalLicense frm = new frmListinternationalLicense();
             frm.ShowDialog();
+        }
+
+        private void manageTestTypesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmListTestTypes frm = new FrmListTestTypes();
+            frm.ShowDialog();
+        }
+
+        private void retakeTestsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListLocalDrivingLicenseApplications frm1 = new frmListLocalDrivingLicenseApplications();
+            frm1.ShowDialog();
         }
 
     }
