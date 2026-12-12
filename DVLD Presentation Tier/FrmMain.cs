@@ -6,6 +6,7 @@ using DVLD_SELF_Version.Applications.ReleaseDetainLicense;
 using DVLD_SELF_Version.Applications.RenewDriverLicense;
 using DVLD_SELF_Version.Applications.ReplaceLostOrDamagedLicense;
 using DVLD_SELF_Version.Applications.TestTypes;
+using DVLD_SELF_Version.Driver;
 using DVLD_SELF_Version.Licenses.DetainLicense;
 using DVLD_SELF_Version.Login;
 using DVLD_SELF_Version.People;
@@ -201,5 +202,16 @@ namespace DVLD_SELF_Version
             frm1.ShowDialog();
         }
 
+        private void driversToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListDrivers frm = new frmListDrivers();
+            frm.ShowDialog();
+        }
+
+        private void releaseDetainedToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmReleaseDetainedLicense frm = new frmReleaseDetainedLicense();
+            frm.ShowDialog();
+        }
     }
 }

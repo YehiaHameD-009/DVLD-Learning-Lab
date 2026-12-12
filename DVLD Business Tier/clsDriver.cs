@@ -84,6 +84,16 @@ namespace DVLD_Business_Tier
 
         }
 
+        public static DataTable GetLicenses(int DriverID)
+        {
+            return clsLicense.GetAllDriverLicenses(DriverID);
+        }
+
+        public static DataTable GetInternationalLicenses(int DriverID)
+        {
+            return clsInternationalLicense.GetDriverInternationalLicenses(DriverID);
+        }
+
         public bool Save()
         {
             switch (Mode)

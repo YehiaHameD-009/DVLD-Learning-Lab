@@ -177,6 +177,7 @@
             this.releaseDetainedToolStripMenuItem.Name = "releaseDetainedToolStripMenuItem";
             this.releaseDetainedToolStripMenuItem.Size = new System.Drawing.Size(308, 45);
             this.releaseDetainedToolStripMenuItem.Text = "Release Detained Driving License";
+            this.releaseDetainedToolStripMenuItem.Click += new System.EventHandler(this.releaseDetainedToolStripMenuItem_Click);
             // 
             // retakeTestsToolStripMenuItem
             // 
@@ -316,6 +317,7 @@
             this.driversToolStripMenuItem.Name = "driversToolStripMenuItem";
             this.driversToolStripMenuItem.Size = new System.Drawing.Size(182, 63);
             this.driversToolStripMenuItem.Text = "&Drivers";
+            this.driversToolStripMenuItem.Click += new System.EventHandler(this.driversToolStripMenuItem_Click);
             // 
             // usersToolStripMenuItem
             // 

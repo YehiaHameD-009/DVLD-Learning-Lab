@@ -1,5 +1,6 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Global;
+using DVLD_SELF_Version.Licenses;
 using DVLD_SELF_Version.Licenses.InternationalLicenses;
 using System;
 using System.Collections.Generic;
@@ -131,6 +132,13 @@ namespace DVLD_SELF_Version.Applications.InternationalLicense
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void llShowLicenseHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            int PersonID = ctrlDriverLicenseinfoWithFilter1.SelectedLicenseInfo.DriverInfo.PersonID;
+            frmShowLicensesHistory frm = new frmShowLicensesHistory(PersonID);
+            frm.ShowDialog();
         }
     }
 }

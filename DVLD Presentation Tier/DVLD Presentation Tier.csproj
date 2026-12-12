@@ -96,6 +96,24 @@
     <Compile Include="Applications\InternationalLicense\frmNewInterNationalLicense.Designer.cs">
       <DependentUpon>frmNewInterNationalLicense.cs</DependentUpon>
     </Compile>
+    <Compile Include="Driver\frmListDrivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Driver\frmListDrivers.Designer.cs">
+      <DependentUpon>frmListDrivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Controls\ControlDriverLicenses.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Licenses\Controls\ControlDriverLicenses.Designer.cs">
+      <DependentUpon>ControlDriverLicenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\frmShowLicensesHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Licenses\frmShowLicensesHistory.Designer.cs">
+      <DependentUpon>frmShowLicensesHistory.cs</DependentUpon>
+    </Compile>
     <Compile Include="Licenses\InternationalLicenses\Controls\CtrlInternationalLicenseInfo.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -327,6 +345,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Applications\InternationalLicense\frmNewInterNationalLicense.resx">
       <DependentUpon>frmNewInterNationalLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Driver\frmListDrivers.resx">
+      <DependentUpon>frmListDrivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Licenses\Controls\ControlDriverLicenses.resx">
+      <DependentUpon>ControlDriverLicenses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Licenses\frmShowLicensesHistory.resx">
+      <DependentUpon>frmShowLicensesHistory.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Licenses\InternationalLicenses\Controls\CtrlInternationalLicenseInfo.resx">
       <DependentUpon>CtrlInternationalLicenseInfo.cs</DependentUpon>

@@ -118,7 +118,8 @@ namespace DVLD_SELF_Version.Licenses.DetainLicense
 
         private void llShowLicenseHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            MessageBox.Show("Not Emplemented Yet", "Under Construction", MessageBoxButtons.OK);
+            frmShowLicensesHistory frm = new frmShowLicensesHistory(ctrlDriverLicenseinfoWithFilter1.SelectedLicenseInfo.DriverInfo.PersonID);
+            frm.ShowDialog();
         }
 
         private void btnClose_Click(object sender, EventArgs e)

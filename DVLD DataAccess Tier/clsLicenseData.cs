@@ -235,8 +235,9 @@ namespace DVLD_DataAccess_Tier
         {
             DataTable dt = new DataTable();
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
-            string query = @"SELECT * FROM Licenses INNER JOIN LicenseClasses
-                             ON Licenses. LicenseClass = LicenseClasses.LicenseClassID
+            string query = @"SELECT Licenses.LicenseID,ApplicationID,LicenseClasses.ClassName, Licenses.IssueDate, 
+		                     Licenses.ExpirationDate, Licenses.IsActive FROM Licenses 
+                             INNER JOIN LicenseClasses ON Licenses. LicenseClass = LicenseClasses.LicenseClassID
                              WHERE DriverID = @DriverID
                              ORDER BY IsActive DESC, ExpirationDate DESC";
 

@@ -1,5 +1,6 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Global;
+using DVLD_SELF_Version.Licenses;
 using DVLD_SELF_Version.Licenses.LocalLicense;
 using DVLD_SELF_Version.Licenses.LocalLicense.Controls;
 using System;
@@ -122,7 +123,9 @@ namespace DVLD_SELF_Version.Applications.RenewDriverLicense
 
         private void llShowLicenseHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            MessageBox.Show("Not Emplemented Yet", "Under Construction", MessageBoxButtons.OK);
+            int PersonID = ctrlDriverLicenseinfoWithFilter1.SelectedLicenseInfo.DriverInfo.PersonID;
+            frmShowLicensesHistory frm = new frmShowLicensesHistory(PersonID);
+            frm.ShowDialog();
         }
 
         private void llShowLicenseinfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)

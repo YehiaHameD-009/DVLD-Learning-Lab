@@ -1,5 +1,6 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Global;
+using DVLD_SELF_Version.Licenses;
 using DVLD_SELF_Version.Licenses.LocalLicense;
 using System;
 using System.Collections.Generic;
@@ -124,7 +125,8 @@ namespace DVLD_SELF_Version.Applications.ReleaseDetainLicense
 
         private void llShowLicenseHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            MessageBox.Show("Not Emplemented Yet", "Under Construction", MessageBoxButtons.OK);
+            frmShowLicensesHistory frm = new frmShowLicensesHistory(ctrlDriverLicenseinfoWithFilter1.SelectedLicenseInfo.DriverInfo.PersonID);
+            frm.ShowDialog();
         }
 
         private void btnClose_Click(object sender, EventArgs e)

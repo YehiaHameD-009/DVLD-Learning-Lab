@@ -1,5 +1,6 @@
 ﻿using DVLD_Business_Tier;
 using DVLD_SELF_Version.Global;
+using DVLD_SELF_Version.Licenses;
 using DVLD_SELF_Version.Licenses.LocalLicense;
 using System;
 using System.Collections.Generic;
@@ -21,14 +22,17 @@ namespace DVLD_SELF_Version.Applications.ReplaceLostOrDamagedLicense
         public frmReplaceLostOrDamagedLicense()
         {
             InitializeComponent();
-            lblApplicationID.Image = IconHelper.Load("Applications.svg", 25);
-            lblRreplacedLicenseID.Image = IconHelper.Load("Replacement_Lost_or_Damaged_License.svg", 25);
-            lblApplicationDate.Image = IconHelper.Load("Date_of_Birth.svg", 25);
-            lblOldLicenseID.Image = IconHelper.Load("Local_Driving_License.svg", 25);
-            lblApplicationFees.Image = IconHelper.Load("Fees.svg", 25);
-            lblCreatedByUser.Image = IconHelper.Load("Current_User_Info_Alt.svg", 25);
-            btnClose.Image = IconHelper.Load("Close_Button.svg",25);
-            btnIssueReplacement .Image = IconHelper.Load("Issue_Driving_License_Alternative.svg", 25);
+            if (LicenseManager.UsageMode != LicenseUsageMode.Designtime)
+            {
+                lblApplicationID.Image = IconHelper.Load("Applications.svg", 25);
+                lblRreplacedLicenseID.Image = IconHelper.Load("Replacement_Lost_or_Damaged_License.svg", 25);
+                lblApplicationDate.Image = IconHelper.Load("Date_of_Birth.svg", 25);
+                lblOldLicenseID.Image = IconHelper.Load("Local_Driving_License.svg", 25);
+                lblApplicationFees.Image = IconHelper.Load("Fees.svg", 25);
+                lblCreatedByUser.Image = IconHelper.Load("Current_User_Info_Alt.svg", 25);
+                btnClose.Image = IconHelper.Load("Close_Button.svg", 25);
+                btnIssueReplacement.Image = IconHelper.Load("Issue_Driving_License_Alternative.svg", 25);
+            }                
         }
 
         private int _GetApplicationTypeID()
@@ -132,7 +136,9 @@ namespace DVLD_SELF_Version.Applications.ReplaceLostOrDamagedLicense
 
         private void llShowLicenseHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            MessageBox.Show("Not Emplemented yet", "Under Construction", MessageBoxButtons.OK);
+            int PersonID = ctrlDriverLicenseinfoWithFilter1.SelectedLicenseInfo.DriverInfo.PersonID;
+            frmShowLicensesHistory frm = new frmShowLicensesHistory(PersonID);
+            frm.ShowDialog();
         }
 
         private void llShowLicenseInfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
