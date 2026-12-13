@@ -200,7 +200,7 @@ This creates a direct connection between the real-world system and the software 
 
 The Business Layer is responsible for representing these concepts and coordinating the business operations related to them.
 
-The architectural patterns used to build these Business Classes are explained in the next part of the documentation.
+The next document explains how the Presentation, Business, and Data Access tiers organize these responsibilities. Later documents examine the patterns used within each tier.
 
 
 ## 8. Summary
@@ -209,4 +209,4 @@ The DVLD system is built around a set of connected business concepts that work t
 
 Understanding these concepts and their relationships provides the foundation for understanding how the system is represented in software.
 
-The next part of the documentation focuses on the architectural patterns used to build and organize these software components.
+The architecture documents build on this system model by explaining how software responsibilities are divided across the tiers and how each tier applies that separation.

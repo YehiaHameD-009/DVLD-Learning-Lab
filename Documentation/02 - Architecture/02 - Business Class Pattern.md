@@ -344,7 +344,7 @@ Knowing what a layer should NOT do is as important as knowing what it should do.
 ---
 ---
 
-## 10. Engineering Takeaways
+## 9. Engineering Takeaways
 The implementation of the first Business Class was not intended to teach CRUD operations only.
 Its primary purpose was to establish a reusable engineering pattern for building every Business Class in the system.
 The following principles summarize the most important lessons learned:

@@ -1,4 +1,5 @@
 ﻿using DVLD_Business_Tier;
+using DVLD_SELF_Version.Licenses;
 using DVLD_SELF_Version.Licenses.LocalLicense;
 using DVLD_SELF_Version.Tests;
 using System;
@@ -178,7 +179,7 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
             deleteApplicationToolStripMenuItem.Enabled = (_currentApp.ApplicationStatus == clsApplication.EnApplicationStatus.New);
             editApplicationToolStripMenuItem.Enabled = !LicenseExists && (_currentApp.ApplicationStatus == clsApplication.EnApplicationStatus.New);
             secToolStripMenuItem.Enabled = !LicenseExists;
-            issueDrivingLicenseFirstTimeToolStripMenuItem .Enabled= (TotalpassedTests == 3) && !LicenseExists;
+            issueDrivingLicenseFirstTimeToolStripMenuItem.Enabled = (TotalpassedTests == 3) && !LicenseExists;
             showLicenseToolStripMenuItem.Enabled = LicenseExists;
 
             bool PassedVisionTest = _currentApp.DoesPassTestType(clsTestTypes.enTestType.VisionTest);
@@ -186,7 +187,7 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
             bool PassedStreetTest = _currentApp.DoesPassTestType(clsTestTypes.enTestType.StreetTest);
 
             secToolStripMenuItem.Enabled = (!PassedVisionTest || !PassedWrittenTest || !PassedStreetTest) && (_currentApp.ApplicationStatus == clsApplication.EnApplicationStatus.New);
-            if (secToolStripMenuItem.Enabled) 
+            if (secToolStripMenuItem.Enabled)
             {
                 visionTestToolStripMenuItem.Enabled = !PassedVisionTest;
                 writtenTestToolStripMenuItem.Enabled = PassedVisionTest && !PassedWrittenTest;
@@ -204,30 +205,30 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
         }
 
         private void editApplicationToolStripMenuItem_Click(object sender, EventArgs e)
-        {            
+        {
             frmAddUpdateLocalDrivingLicesnseApplication frm = new frmAddUpdateLocalDrivingLicesnseApplication(_currentApp.LocalDrivingLicenseApplicationID);
             frm.ShowDialog();
             frmListLocalDrivingLicenseApplications_Load(null, null);
-        }         
+        }
 
         private void deleteApplicationToolStripMenuItem_Click(object sender, EventArgs e)
         {
             DialogResult result = MessageBox.Show("Are you sure you want to delete this application?",
-                                                  "Confirm Delete",MessageBoxButtons.YesNo,MessageBoxIcon.Warning);
-            if (result == DialogResult.No) 
+                                                  "Confirm Delete", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (result == DialogResult.No)
             {
                 return;
             }
-            
+
             if (_currentApp.Delete())
             {
-                 MessageBox.Show("Application Deleted Successfully.", "Deleted", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Application Deleted Successfully.", "Deleted", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                 frmListLocalDrivingLicenseApplications_Load(null, null);
+                frmListLocalDrivingLicenseApplications_Load(null, null);
             }
             else
             {
-                 MessageBox.Show("Couldn't delete application, other data depends on it.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Couldn't delete application, other data depends on it.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -240,7 +241,7 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
                 return;
             }
 
-            if (_currentApp.SetCancelled()) 
+            if (_currentApp.SetCancelled())
             {
                 MessageBox.Show("Application Canceled Successfully.", "Canceled", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
@@ -270,12 +271,12 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
 
         private void writtenTestToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if (!clsLocalDrivingLicenseApplication.DoesPassTestType(_currentApp.LocalDrivingLicenseApplicationID,clsTestTypes.enTestType.VisionTest))
+            if (!clsLocalDrivingLicenseApplication.DoesPassTestType(_currentApp.LocalDrivingLicenseApplicationID, clsTestTypes.enTestType.VisionTest))
             {
                 MessageBox.Show("Person Should Pass the Vision Test First!", "Not Allowed", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
-            clsTestAppointment Appointment = 
+            clsTestAppointment Appointment =
             clsTestAppointment.GetLastTestAppointment(clsTestTypes.enTestType.WrittenTest, _currentApp.LocalDrivingLicenseApplicationID);
 
             if (Appointment == null)
@@ -296,10 +297,10 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
                 return;
             }
 
-            clsTestAppointment Appointment = 
+            clsTestAppointment Appointment =
             clsTestAppointment.GetLastTestAppointment(clsTestTypes.enTestType.StreetTest, _currentApp.LocalDrivingLicenseApplicationID);
 
-            if (Appointment == null) 
+            if (Appointment == null)
             {
                 MessageBox.Show("No Street Test Appointment Found!", "Set Appointment", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
@@ -354,12 +355,16 @@ namespace DVLD_SELF_Version.Applications.LocalDrivingLicense
             }
         }
 
+        private void showToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmShowLicensesHistory frm = new frmShowLicensesHistory(_currentApp.ApplicantPersonID);
+            frm.ShowDialog();
+
+        }
+
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
         }
-
-       
     }
-
 }

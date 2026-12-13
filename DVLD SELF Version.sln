@@ -19,6 +19,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02 - Architecture", "02 - A
 		Documentation\02 - Architecture\01 - Three-Tier Architecture.md = Documentation\02 - Architecture\01 - Three-Tier Architecture.md
 		Documentation\02 - Architecture\02 - Business Class Pattern.md = Documentation\02 - Architecture\02 - Business Class Pattern.md
 		Documentation\02 - Architecture\03 - Data Access Layer Pattern.md = Documentation\02 - Architecture\03 - Data Access Layer Pattern.md
+		Documentation\02 - Architecture\04 - Presentation Layer Pattern.md = Documentation\02 - Architecture\04 - Presentation Layer Pattern.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01 - System Understanding", "01 - System Understanding", "{CC903A0F-D11D-43CB-AD7C-6803DA267942}"

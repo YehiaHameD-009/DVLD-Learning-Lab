@@ -14,7 +14,7 @@ Instead of focusing only on writing code, every important design decision is stu
 ## The Journey Beyond DVLD
 
 The knowledge, engineering patterns, and design decisions developed throughout this repository represent the beginning of a much larger journey.
-These ideas will continue to evolve and become part of future software systems, starting with the National License Management System (NLMS).
+These ideas will continue to evolve and become part of future software systems.
 
 ## Engineering Documentation
 

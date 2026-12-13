@@ -149,8 +149,6 @@ The Presentation Tier handles user interaction, the Business Tier handles busine
 
 ## Summary
 
-The DVLD project uses a Three-Tier structure to separate the responsibilities of the application.
+The three tiers divide user interaction, business behavior, and database communication into distinct responsibilities.
 
-The Presentation Tier handles user interaction, the Business Tier handles business logic, and the Data Access Tier handles communication with the database.
-
-Understanding this separation provides the foundation for understanding how the different parts of the project work together.
+Understanding this structure makes it easier to examine how each tier carries out its role. The next document focuses on the Business Tier and the pattern used to build its Business Classes.
