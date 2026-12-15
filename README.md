@@ -27,3 +27,9 @@ Every journey starts with learning.
 Every system starts with understanding.
 
 And this is only the beginning.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+Third-party icon attributions are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
